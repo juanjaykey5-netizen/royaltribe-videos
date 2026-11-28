@@ -15,3 +15,4 @@
 2026-11-26 | fin | padrao | mito x fato | Black Friday: juros diferidos e protecao do cartao | esmeralda | montserrat | Keren | dream
 2026-11-27 | car | padrao | problema + 3 passos + checklist | retencao de imposto (IRS Tax Withholding Estimator / W-4) | por-do-sol | nunito | - | -
 2026-11-27 | bib | mito | curiosidade | Jonas 1:17 grande peixe (nao baleia) | aljava | fira | Will-PT | jazz
+2026-11-28 | car | carrossel-foto | afirmacao + mito x texto | Deus ajuda quem se ajuda nao esta na Biblia / Salmos 121:1-2 (C02) | menta | archivo | - | -

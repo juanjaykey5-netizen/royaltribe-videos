@@ -1,0 +1,78 @@
+{
+ "theme": "menta",
+ "font": "archivo",
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "foto_tint": 0.45,
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "NÃO ESTÁ NA BÍBLIA",
+   "title": "“Deus ajuda quem se ajuda” não é versículo",
+   "sub": "Mas o Salmo 121 diz algo ainda melhor.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "Está na Bíblia: Deus só ajuda quem se esforça primeiro.",
+   "b_label": "O QUE O TEXTO MOSTRA",
+   "b_text": "A frase não consta no texto bíblico. O Salmo 121 aponta o socorro vindo do Senhor."
+  },
+  {
+   "type": "verso",
+   "label": "SALMOS 121:1-2",
+   "text": "Elevo os olhos para os montes: de onde me virá o socorro? O meu socorro vem do Senhor, que fez o céu e a terra.",
+   "ref": "Salmos 121:1-2",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "A resposta é o Senhor",
+   "body": "O salmista pergunta de onde vem o socorro. A resposta do texto não é “do meu esforço”: é “do Senhor, que fez o céu e a terra”.",
+   "art": "ovelha"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "De onde vem a frase",
+   "body": "Em inglês, a frase aparece em Algernon Sidney (1698) e foi popularizada por Benjamin Franklin no Poor Richard’s Almanack (1736). Não nasceu nas Escrituras.",
+   "source": "Wikipedia, “God helps those who help themselves”"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Sem peso a mais",
+   "body": "Quem acha que tudo depende só de si, carrega demais. O texto convida a olhar para o Senhor e, ainda assim, seguir com sabedoria. A Bíblia também valoriza o trabalho (ex.: Provérbios 6:6-8).",
+   "art": "coracao"
+  },
+  {
+   "type": "convite",
+   "title": "Quer descobrir mais assim?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Curiosidades que conectam com a sua vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Mande para alguém que repete essa frase. Siga o Aljava GC para o próximo mito.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "pomba"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C02-1.jpg",
+  "imagens/biblia/C02-2.jpg",
+  "imagens/biblia/C02-3.jpg"
+ ]
+}
