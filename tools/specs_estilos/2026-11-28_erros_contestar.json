@@ -1,0 +1,68 @@
+{
+ "estilo": "cinetico",
+ "theme": "royal",
+ "font": "crimson",
+ "durs": [
+  8.28,
+  6.35,
+  9.95,
+  6.83
+ ],
+ "scenes": [
+  {
+   "type": "kin",
+   "img": "imagens/2026-11-28_credito_1.jpg",
+   "tint": 0.68,
+   "lines": [
+    "Erro 1",
+    "Não explicar",
+    "por escrito"
+   ],
+   "hl": [
+    0
+   ],
+   "logo": true
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-11-28_credito_2.jpg",
+   "tint": 0.66,
+   "lines": [
+    "Erro 2",
+    "Mandar",
+    "originais"
+   ],
+   "hl": [
+    2
+   ]
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-11-28_credito_3.jpg",
+   "tint": 0.62,
+   "lines": [
+    "Erro 3",
+    "Só a empresa",
+    "de crédito"
+   ],
+   "hl": [
+    0
+   ],
+   "ref": "Fonte: CFPB"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-11-28_credito_4.jpg",
+   "tint": 0.68,
+   "lines": [
+    "Salve e mande",
+    "CONSULTORIA",
+    "no direct"
+   ],
+   "hl": [
+    1
+   ],
+   "ref": "Conteúdo educacional"
+  }
+ ]
+}
