@@ -1,0 +1,14 @@
+{
+ "estilo": "poster",
+ "theme": "lavanda",
+ "font": "poppins",
+ "slides": [
+  {"type": "cover", "kicker": "Remessas para o Brasil", "l1": "Vai mandar dinheiro pro Brasil?", "hl": "Mito ou fato?", "sub": "Arraste e confira seus direitos"},
+  {"type": "mito", "myth": "Só descubro quanto chega depois de pagar.", "fact": "Antes de pagar, você geralmente vê taxas, câmbio e o valor que deve chegar.", "ref": "Fonte: CFPB"},
+  {"type": "mito", "myth": "Fechou o envio, não tem volta.", "fact": "Em geral, dá para cancelar em até 30 minutos, sem taxa, se o dinheiro não foi retirado nem depositado.", "ref": "Fonte: CFPB"},
+  {"type": "mito", "myth": "Se deu erro, o prazo já passou.", "fact": "Você tem 180 dias para avisar a empresa, contados da data de disponibilidade informada.", "ref": "Fonte: CFPB"},
+  {"type": "point", "tag": "ATENÇÃO", "title": "O que chega pode ser menor", "body": ["Taxas do banco do destinatário e impostos do país podem reduzir o valor recebido.", "Compare o custo total e o valor entregue entre empresas."]},
+  {"type": "list", "title": "Antes de enviar, confira", "items": ["Taxa e câmbio informados", "Valor que deve chegar", "Data de disponibilidade", "Guarde o recibo e prints", "Erro? Avise a empresa logo"]},
+  {"type": "cta", "l1": "Quer organizar o dinheiro da família?", "hl": "Fale com a gente", "sub": "Consultoria para famílias brasileiras e hispânicas.", "kw": "CONSULTORIA", "disc": "Fonte: CFPB (consumerfinance.gov). Conteúdo educacional, não é aconselhamento financeiro ou jurídico. Regras podem variar."}
+ ]
+}
