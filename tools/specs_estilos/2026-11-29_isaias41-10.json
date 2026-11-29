@@ -1,0 +1,10 @@
+{"estilo": "quiz", "theme": "rosa-fofo", "font": "anton", "durs": [11.08, 8.91, 7.08, 6.92, 5.88, 7.24],
+ "brand": {"logo": "brand/aljava_transparente.png", "name": ""},
+ "scenes": [
+ {"type": "quizq", "q": "O que Deus promete em Isaías 41:10?", "opts": ["O medo some", "Ele está contigo", "Tudo dá certo"]},
+ {"type": "quizans", "q": "O que Deus promete em Isaías 41:10?", "opts": ["O medo some", "Ele está contigo", "Tudo dá certo"], "correct": 1, "text": "não temas, porque eu sou contigo", "ref": "Isaías 41:10 (ARC)"},
+ {"type": "kin", "img": "imagens/biblia/V02-1.jpg", "tint": 0.45, "lines": ["Eu te esforço,", "te ajudo e", "te sustento"], "hl": [2], "sub": "Isaías 41:10 (ARC)"},
+ {"type": "kin", "img": "imagens/biblia/V02-3.jpg", "tint": 0.45, "lines": ["Não é ausência", "do medo, é a", "companhia de Deus"], "hl": [2]},
+ {"type": "kin", "img": "imagens/biblia/V02-2.jpg", "tint": 0.5, "lines": ["Leve em oração", "e dê só o", "próximo passo"], "hl": [2]},
+ {"type": "kin", "lines": ["Estude a Bíblia", "com o", "Aljava GC"], "hl": [2], "size": 96, "logo": true}
+ ]}
