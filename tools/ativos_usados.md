@@ -4,3 +4,6 @@
 2026-11-28 | fin_09.jpg | erros ao contestar relatório de crédito
 2026-11-28 | fin_03.jpg | erros ao contestar relatório de crédito
 2026-11-28 | fin_06.jpg | erros ao contestar relatório de crédito
+2026-11-29 | V02-1.png | Isaias 41:10 quiz
+2026-11-29 | V02-2.png | Isaias 41:10 quiz
+2026-11-29 | V02-3.png | Isaias 41:10 quiz

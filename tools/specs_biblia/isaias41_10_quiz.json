@@ -1,0 +1,10 @@
+{"estilo":"quiz","theme":"rosa-fofo","font":"anton","durs":[12.43,6.35,8.59,10.19,6.77,11.63],
+"brand":{"logo":"brand/aljava_transparente.png","name":""},
+"scenes":[
+{"type":"quizq","q":"Segundo Isaías 41:10, por que não temer?","opts":["Tudo vai dar certo","Eu sou contigo","O medo não existe"]},
+{"type":"quizans","q":"Segundo Isaías 41:10, por que não temer?","opts":["Tudo vai dar certo","Eu sou contigo","O medo não existe"],"correct":1,"text":"não temas, porque eu sou contigo","ref":"Isaías 41:10 (ARC)"},
+{"type":"kin","img":"imagens/biblia/V02-1.jpg","tint":0.5,"lines":["Presença,","não garantia","de facilidade"],"hl":[0]},
+{"type":"kin","img":"imagens/biblia/V02-2.jpg","tint":0.45,"lines":["Dito a Israel","num tempo","de medo"],"hl":[0]},
+{"type":"kin","img":"imagens/biblia/V02-3.jpg","tint":0.5,"lines":["Escreva","seu medo e leia","em voz alta"],"hl":[0]},
+{"type":"kin","lines":["Estude com","o Aljava GC","Salve e envie"],"hl":[1],"size":96,"logo":true}
+]}
