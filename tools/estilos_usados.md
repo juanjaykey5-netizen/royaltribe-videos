@@ -20,3 +20,4 @@
 2026-11-29 | car | poster | mito x fato | remessas para o Brasil: direitos (CFPB) | lavanda | poppins | - | -
 2026-11-29 | bib | quiz | versiculo + reflexao | Isaias 41:10 (nao temas) | rosa-fofo | anton | Roberta | groove
 2026-11-30 | car | carrossel-foto | cena + mito x texto | Ester: coragem na hora certa, Ester 4:14 (C03) | grafite | dmsans | - | -
+2026-11-30 | fin | padrao | 3 passos | credito do zero nos EUA (refacao: 3 jeitos) | oceano | oswald | Keren | bright
