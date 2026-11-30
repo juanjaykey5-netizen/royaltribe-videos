@@ -1,0 +1,123 @@
+{
+ "theme": "oceano",
+ "font": "oswald",
+ "estilo": "padrao",
+ "durs": [
+  6.53,
+  8.36,
+  10.68,
+  8.44,
+  8.12,
+  5.15
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "img": "imagens/2026-11-30_credito_hook_fin04.jpg",
+   "tint": 0.68,
+   "blur": 9,
+   "logosize": 90,
+   "logoy": 255,
+   "l1": "Crédito do Brasil",
+   "l2": "não vale nos EUA",
+   "big": "ZERO",
+   "ring": "0",
+   "ringlabel": "histórico nos EUA",
+   "sub1": "Em geral, os bureaus dos EUA",
+   "sub2": "não veem seu passado no Brasil"
+  },
+  {
+   "type": "stat",
+   "img": "imagens/2026-11-30_credito_bureaus_fin12.jpg",
+   "tint": 0.7,
+   "blur": 9,
+   "title": "Quem guarda tudo",
+   "big": "3",
+   "unit": "bureaus",
+   "line": "Equifax, Experian, TransUnion",
+   "chips": [
+    "Equifax",
+    "Experian",
+    "TransUnion",
+    "Relatório"
+   ],
+   "foot": "Quem chega de fora, em geral, começa em branco"
+  },
+  {
+   "type": "cards",
+   "img": "imagens/2026-11-30_credito_passos_fin13.jpg",
+   "tint": 0.7,
+   "blur": 9,
+   "t1": "3 jeitos de",
+   "t2": "começar do zero",
+   "cards": [
+    [
+     "1",
+     "Cartão garantido",
+     "Seu depósito vira o limite;",
+     "veja se reporta aos 3 bureaus."
+    ],
+    [
+     "2",
+     "Credit builder",
+     "Parcelas de 6 a 24 meses; o valor",
+     "fica retido até o fim."
+    ],
+    [
+     "3",
+     "Pague em dia",
+     "E confira seu relatório grátis",
+     "em annualcreditreport.com."
+    ]
+   ],
+   "note": "Fonte: CFPB"
+  },
+  {
+   "type": "calc",
+   "img": "imagens/2026-11-30_credito_calc_fin01.jpg",
+   "tint": 0.7,
+   "blur": 9,
+   "title": "Exemplo com cartão",
+   "rows": [
+    [
+     "Depósito",
+     "$200"
+    ],
+    [
+     "Limite do cartão",
+     "$200"
+    ]
+   ],
+   "result": [
+    "Use no máximo 30%",
+    "$60"
+   ],
+   "foot": "Exemplo ilustrativo. Fonte: CFPB."
+  },
+  {
+   "type": "rule",
+   "img": "imagens/2026-11-30_credito_atencao_fin08.jpg",
+   "tint": 0.7,
+   "blur": 9,
+   "a": "Veja as taxas",
+   "b": "e pague",
+   "c": "em dia.",
+   "w1": "Atraso prejudica seu score.",
+   "w2": "Pergunte se reporta aos 3 bureaus"
+  },
+  {
+   "type": "cta",
+   "img": "imagens/2026-11-30_credito_cta_fin11.jpg",
+   "tint": 0.72,
+   "blur": 9,
+   "a": "Salve e envie",
+   "b": "para quem está construindo",
+   "c": "crédito nos EUA",
+   "disc": [
+    "Conteúdo educacional. Não é aconselhamento financeiro.",
+    "Taxas, juros e regras variam por banco.",
+    "Fontes: CFPB, annualcreditreport.com"
+   ]
+  }
+ ]
+}

@@ -24,7 +24,7 @@ def hook(sp):
             lw = logo(img, x0, 245, 92, a=la)
             T(img, BRAND_NAME, x0 + lw + 20, 291, 32, M.LIGHT, a=0.95 * la, anchor='lm')
         else:  # logo ja traz o nome da marca: centralizado no topo
-            logo(img, W / 2, 232, 160, a=la, center=True)
+            logo(img, W / 2, sp.get('logoy', 232), sp.get('logosize', 160), a=la, center=True)
         T(img, sp['l1'], W / 2, 440, 86, WHITE, a=eo3(pr(t, 0.1, 0.4)))
         T(img, sp['l2'], W / 2, 550, 86, WHITE, a=eo3(pr(t, 0.4, 0.4)))
         pop(img, sp['big'], 730, 190, GOLD, t, 0.9)
@@ -167,6 +167,17 @@ def build(spec_path, outdir):
             M._over(img, im, (int(W / 2 - sz / 2), int(cy - sz / 2 + bob)))
         return g
     M.SCENES = [(with_art(TYPES[s['type']](s), s['art'], s.get('arty', 1280), s.get('artsize', 340)) if s.get('art') else TYPES[s['type']](s)) for s in scenes]
+    if any(sc.get('img') for sc in scenes):  # fundo = imagem do Banco de ativos (opcional por cena), com blur opcional
+        from make_estilos import bg_img
+        from PIL import ImageFilter
+        def bgsel(tg):
+            i = 0
+            for j, s0 in enumerate(M.STARTS):
+                if s0 <= tg + 1e-6: i = j
+            sc = scenes[i]
+            im = bg_img(sc['img'], max(0, min(1, (tg - M.STARTS[i]) / durs[i])), sc.get('tint', 0.66))
+            return im.filter(ImageFilter.GaussianBlur(sc['blur'])) if sc.get('blur') else im
+        M.background = bgsel
     M.SRC_Y0 = 235
     def one(i):
         M.render(i, os.path.join(outdir, f's{i+1}.mp4'))

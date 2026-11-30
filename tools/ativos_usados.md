@@ -7,3 +7,9 @@
 2026-11-29 | V02-1.png | Isaias 41:10 quiz
 2026-11-29 | V02-2.png | Isaias 41:10 quiz
 2026-11-29 | V02-3.png | Isaias 41:10 quiz
+2026-11-30 | fin_04.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-11-30 | fin_12.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-11-30 | fin_13.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-11-30 | fin_01.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-11-30 | fin_08.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-11-30 | fin_11.jpg | refação: 3 jeitos de começar crédito nos EUA
