@@ -1,0 +1,78 @@
+{
+ "theme": "grafite",
+ "font": "dmsans",
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "foto_tint": 0.45,
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "CURIOSIDADE BÍBLICA",
+   "title": "Ester teve medo. E foi",
+   "sub": "O texto mostra: coragem não é ausência de medo.",
+   "art": "coracao"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "Coragem é agir sem sentir medo de nada.",
+   "b_label": "O QUE O TEXTO MOSTRA",
+   "b_text": "Ester conhecia o risco de entrar sem ser chamada e, mesmo assim, decidiu ir ao rei."
+  },
+  {
+   "type": "verso",
+   "label": "ESTER 4:14",
+   "text": "Porque, se de todo te calares neste tempo, socorro e livramento doutra parte virá para os judeus, mas tu e a casa de teu pai perecereis; e quem sabe se para tal tempo como este chegaste a este reino?",
+   "ref": "Ester 4:14",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "Ela não agiu sozinha",
+   "body": "Antes de ir, Ester pede que o povo jejue por ela por três dias (Ester 4:16). No texto, a decisão dela vem acompanhada de comunidade.",
+   "art": "estrela"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "O risco era real",
+   "body": "Entrar no pátio interior sem ser chamado trazia sentença de morte, salvo se o rei estendesse o cetro de ouro. E Ester não era chamada havia trinta dias.",
+   "source": "Ester 4:11 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Sem garantia, com propósito",
+   "body": "Mardoqueu não promete resultado: ele faz uma pergunta, “quem sabe?”. Ester decide sem garantia (“perecendo, pereço”, 4:16). Isso aproxima a história do nosso dia a dia.",
+   "art": "sol"
+  },
+  {
+   "type": "convite",
+   "title": "Quer descobrir mais assim?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Curiosidades que conectam com a sua vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Mande para alguém que precisa de coragem hoje. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "coracao"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C03-1.jpg",
+  "imagens/biblia/C03-2.jpg",
+  "imagens/biblia/C03-3.jpg"
+ ]
+}
