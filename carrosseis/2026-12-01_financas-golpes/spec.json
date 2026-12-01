@@ -1,0 +1,10 @@
+{"theme":"ameixa","font":"merriweather","handle":"@realstart.consultantofc","slides":[
+{"type":"cover","kicker":"ALERTA DE GOLPE","l1":"US$ 3,5 bilhões perdidos em golpes de falso atendente:","hl":"não seja o próximo","sub":"Dados da FTC, 2025. Arraste"},
+{"type":"alert","tag":"FATO 1","title":"1 em cada 3 denúncias é impostor","body":["A FTC diz que quase 1 em 3 denúncias de fraude envolve alguém se passando por outro.","É o golpe nº 1 há nove anos seguidos."]},
+{"type":"alert","tag":"FATO 2","title":"Falso banco: o golpe mais caro","body":["Tudo começa com um falso alerta de segurança.","Mensagem de texto ou ligação que cria pânico."]},
+{"type":"alert","tag":"FATO 3","title":"Falsa multa de pedágio por SMS","body":["Golpes de pedágio atrasado fizeram os casos de falso governo subir 40%.","Não clique no link da mensagem."]},
+{"type":"tip","n":1,"title":"Governo não cobra por telefone","body":["A FTC diz que nunca exige dinheiro, faz ameaças ou manda transferir.","Se mandam, é golpe."]},
+{"type":"tip","n":2,"title":"Pare, desligue, confirme","body":["Ligue você mesmo para o número oficial do banco ou da agência.","Nunca use o número da mensagem."]},
+{"type":"list","title":"Checklist anti-golpe","items":["Desconfie de pressa e ameaça","Não clique em links de SMS","Confirme pelo site ou telefone oficial","Denuncie em ReportFraud.ftc.gov"]},
+{"type":"cta","l1":"Quer proteger a sua família?","hl":"Fale com a gente","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Conteúdo educacional. Não é aconselhamento financeiro ou jurídico. Fonte: FTC (ftc.gov), 2025-2026."}
+]}
