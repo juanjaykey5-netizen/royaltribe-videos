@@ -1,0 +1,114 @@
+{
+ "estilo": "mito",
+ "theme": "ameixa",
+ "font": "merriweather",
+ "durs": [
+  6.61,
+  7.39,
+  6.77,
+  4.05,
+  5.56,
+  6.2
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "mito",
+   "myth": "Rute era israelita",
+   "text": "tomaram para si mulheres moabitas",
+   "ref": "Rute 1:4",
+   "foot": "Almeida Revista e Corrigida"
+  },
+  {
+   "type": "kin",
+   "bg": "liso",
+   "lines": [
+    "Moabita,",
+    "estrangeira,",
+    "mas fiel"
+   ],
+   "hl": [
+    0
+   ],
+   "logo": true,
+   "disc": [
+    "Rute 1:4 (ARC)"
+   ],
+   "img": "imagens/biblia/V03-2.jpg",
+   "tint": 0.45
+  },
+  {
+   "type": "kin",
+   "bg": "liso",
+   "lines": [
+    "O teu povo",
+    "é o meu povo",
+    "o teu Deus",
+    "é o meu Deus"
+   ],
+   "hl": [
+    1
+   ],
+   "logo": true,
+   "disc": [
+    "Rute 1:16 (ARC)"
+   ]
+  },
+  {
+   "type": "kin",
+   "bg": "liso",
+   "lines": [
+    "Colheu espigas",
+    "para sustentar",
+    "a família"
+   ],
+   "hl": [
+    0
+   ],
+   "logo": true,
+   "disc": [
+    "Rute 2:2-3 (ARC)"
+   ],
+   "img": "imagens/biblia/V03-1.jpg",
+   "tint": 0.45
+  },
+  {
+   "type": "kin",
+   "bg": "liso",
+   "lines": [
+    "Obede, filho",
+    "de Rute, foi",
+    "avô de Davi"
+   ],
+   "hl": [
+    2
+   ],
+   "logo": true,
+   "disc": [
+    "Rute 4:17 (ARC)"
+   ],
+   "img": "imagens/biblia/V03-3.jpg",
+   "tint": 0.45
+  },
+  {
+   "type": "kin",
+   "bg": "liso",
+   "lines": [
+    "Estude a Bíblia",
+    "com calma com",
+    "o Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "logo": true,
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local.",
+    "Texto bíblico: Almeida Revista e Corrigida."
+   ]
+  }
+ ]
+}

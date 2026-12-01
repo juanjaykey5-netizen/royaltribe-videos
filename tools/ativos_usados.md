@@ -13,3 +13,6 @@
 2026-11-30 | fin_01.jpg | refação: 3 jeitos de começar crédito nos EUA
 2026-11-30 | fin_08.jpg | refação: 3 jeitos de começar crédito nos EUA
 2026-11-30 | fin_11.jpg | refação: 3 jeitos de começar crédito nos EUA
+2026-12-01 | V03-1.png | Rute e a lealdade (mito)
+2026-12-01 | V03-2.png | Rute e a lealdade (mito)
+2026-12-01 | V03-3.png | Rute e a lealdade (mito)
