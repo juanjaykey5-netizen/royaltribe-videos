@@ -1,0 +1,78 @@
+{
+ "theme": "por-do-sol",
+ "font": "nunito",
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "foto_tint": 0.62,
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "VOCÊ SABIA?",
+   "title": "A armadura de Deus não se veste sozinha",
+   "sub": "Efésios 6 pede uma atitude. Arraste e veja.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "É um escudo mágico que protege automaticamente, sem eu fazer nada.",
+   "b_label": "O QUE O TEXTO DIZ",
+   "b_text": "Paulo usa verbos de ação: \"revesti-vos\" e \"tomai\". A armadura é de Deus, e é preciso vesti-la."
+  },
+  {
+   "type": "verso",
+   "label": "EFÉSIOS 6:13",
+   "text": "Portanto, tomai toda a armadura de Deus, para que possais resistir no dia mau e, havendo feito tudo, ficar firmes.",
+   "ref": "Efésios 6:13",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "O objetivo é ficar firme",
+   "body": "O versículo não fala em atacar ninguém. Fala em resistir e ficar firmes. E, segundo Efésios 6:12 (ARC), a luta \"não é contra carne e sangue\", ou seja, não é contra pessoas.",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Uma carta escrita da prisão",
+   "body": "Nesta carta Paulo se apresenta como prisioneiro (Efésios 3:1; 4:1). Inferência: ao falar de armadura, ele pode ter em mente os soldados romanos que ele via, mas o texto não afirma isso.",
+   "source": "Efésios 3:1; 4:1; 6:11-13 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Fé que se pratica",
+   "body": "Em Efésios 6:14-17, Paulo cita peças como a verdade, a justiça e a fé. Dá para ler, estudar e praticar uma de cada vez, com calma, e em comunidade.",
+   "art": "coracao"
+  },
+  {
+   "type": "convite",
+   "title": "Quer estudar Efésios 6 com a gente?",
+   "bullets": [
+    "Passo a passo, direto no texto bíblico",
+    "Linguagem simples, sem pressa",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Envie para alguém que está cansado da luta. Siga o Aljava GC para a próxima curiosidade bíblica.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "estrela"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C04-1.jpg",
+  "imagens/biblia/C04-2.jpg",
+  "imagens/biblia/C04-3.jpg"
+ ]
+}
