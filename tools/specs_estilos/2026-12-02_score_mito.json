@@ -1,0 +1,70 @@
+{
+ "estilo": "cinetico",
+ "theme": "menta",
+ "font": "fira",
+ "durs": [
+  6.69,
+  7.81,
+  6.19,
+  9.65
+ ],
+ "scenes": [
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-02_score_salario_fin10.jpg",
+   "tint": 0.66,
+   "lines": [
+    "MITO: renda",
+    "sobe o score?",
+    "FATO: não"
+   ],
+   "hl": [
+    2
+   ],
+   "logo": true
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-02_score_pagar_fin182.jpg",
+   "tint": 0.68,
+   "lines": [
+    "Pagar em dia",
+    "35%",
+    "Limite usado 30%"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-02_score_tempo_fin184.jpg",
+   "tint": 0.66,
+   "lines": [
+    "Histórico 15%",
+    "Contas novas 10%",
+    "Variedade 10%"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-02_score_passos_fin190.jpg",
+   "tint": 0.66,
+   "lines": [
+    "Salve e envie",
+    "para quem está",
+    "criando crédito"
+   ],
+   "hl": [
+    0
+   ],
+   "ref": "Fonte: myFICO",
+   "disc": [
+    "Conteúdo educacional, não é aconselhamento financeiro."
+   ]
+  }
+ ]
+}

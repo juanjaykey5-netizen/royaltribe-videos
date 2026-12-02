@@ -16,3 +16,8 @@
 2026-12-01 | V03-1.png | Rute e a lealdade (mito)
 2026-12-01 | V03-2.png | Rute e a lealdade (mito)
 2026-12-01 | V03-3.png | Rute e a lealdade (mito)
+2026-12-02 | gancho_orcamento_envelopes.mp4 | mito x fato: salario nao conta no score
+2026-12-02 | fin_10.jpg | idem
+2026-12-02 | fin_182.jpg | idem
+2026-12-02 | fin_184.jpg | idem
+2026-12-02 | fin_190.jpg | idem
