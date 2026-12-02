@@ -24,3 +24,4 @@
 2026-12-01 | car | padrao | fatos FTC + checklist | golpes impostor (FTC) | ameixa | merriweather | - | -
 2026-12-01 | bib | mito | curiosidade (mito x texto) | Rute 1:4,16 e 4:17 (Rute moabita, lealdade) | esmeralda | montserrat | Will-PT | drive
 2026-12-02 | car | carrossel-foto | afirmacao + mito x texto | armadura de Deus nao se veste sozinha, Efesios 6:13 (C04) | por-do-sol | nunito | - | -
+2026-12-02 | fin | cinetico | mito x fato | salario nao conta no score (myFICO) | menta | fira | Diego | pulse
