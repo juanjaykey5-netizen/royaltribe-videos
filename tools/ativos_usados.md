@@ -21,3 +21,6 @@
 2026-12-02 | fin_182.jpg | idem
 2026-12-02 | fin_184.jpg | idem
 2026-12-02 | fin_190.jpg | idem
+2026-12-03 | V04-1.png | Noé: sete e sete (quiz)
+2026-12-03 | V04-2.png | Noé: sete e sete (quiz)
+2026-12-03 | V04-3.png | Noé: sete e sete (quiz)

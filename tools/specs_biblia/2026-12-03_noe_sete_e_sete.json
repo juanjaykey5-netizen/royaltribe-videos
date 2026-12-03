@@ -1,0 +1,95 @@
+{
+ "estilo": "quiz",
+ "theme": "aljava",
+ "font": "archivo",
+ "durs": [
+  5.15,
+  8.05,
+  6.11,
+  6.27,
+  5.72,
+  6.93
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "quizq",
+   "q": "Noé levou só dois de cada animal?",
+   "opts": [
+    "Sim, só dois",
+    "Sete de alguns",
+    "Não diz nada"
+   ]
+  },
+  {
+   "type": "quizans",
+   "q": "Noé levou só dois de cada animal?",
+   "opts": [
+    "Sim, só dois",
+    "Sete de alguns",
+    "Não diz nada"
+   ],
+   "correct": 1,
+   "text": "limpos: sete e sete; os demais: dois",
+   "ref": "Gênesis 7:2 (ARC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V04-1.jpg",
+   "tint": 0.5,
+   "lines": [
+    "A Bíblia separa",
+    "os animais",
+    "limpos"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Gênesis 7:2 (ARC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V04-2.jpg",
+   "tint": 0.5,
+   "lines": [
+    "As aves",
+    "também:",
+    "sete e sete,",
+    "macho e fêmea"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Gênesis 7:3 (ARC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V04-3.jpg",
+   "tint": 0.45,
+   "lines": [
+    "Leia o texto",
+    "com calma e",
+    "descubra mais"
+   ],
+   "hl": [
+    2
+   ]
+  },
+  {
+   "type": "kin",
+   "lines": [
+    "Estude a Bíblia",
+    "com o",
+    "Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "size": 96,
+   "logo": true
+  }
+ ]
+}
