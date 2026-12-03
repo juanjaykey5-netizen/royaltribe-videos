@@ -1,0 +1,10 @@
+{"theme":"esmeralda","handle":"@realstart.consultantofc","slides":[
+{"type":"cover","kicker":"DINHEIRO NO BANCO","l1":"Quanto do seu dinheiro o banco","hl":"protege de verdade?","sub":"Arraste e confira"},
+{"type":"alert","tag":"FATO 1","title":"O FDIC protege até US$ 250 mil","body":["Esse é o valor por pessoa, por banco segurado e por tipo de conta.","Só vale para bancos que têm o seguro do FDIC."]},
+{"type":"tip","n":2,"title":"Tipos de conta contam separado","body":["Conta individual, conjunta e aposentadoria (IRA) são categorias diferentes.","Dentro da mesma categoria e do mesmo banco, os saldos se somam."]},
+{"type":"alert","tag":"ATENÇÃO","title":"Nem tudo no banco é depósito","body":["Ações, fundos, títulos, criptomoedas e apólices de seguro de vida não são cobertos.","Vale mesmo se o produto for vendido por um banco segurado."]},
+{"type":"tip","n":3,"title":"Confirme se o seu banco é segurado","body":["Use o BankFind, ferramenta oficial do FDIC, e busque o nome do banco.","O seguro não cobre falha de instituição sem seguro do FDIC."]},
+{"type":"tip","n":4,"title":"Calcule o que está coberto","body":["O FDIC tem o EDIE, um estimador online de cobertura.","Útil para quem guarda muito dinheiro em um único banco."]},
+{"type":"list","title":"Checklist em 4 passos","items":["Confirme que o banco é segurado","Some seus saldos por categoria","Separe o que não é depósito","Teste no EDIE do FDIC"]},
+{"type":"cta","l1":"Quer organizar suas finanças?","hl":"Fale com a gente","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fonte: FDIC (fdic.gov, Understanding Deposit Insurance). Conteúdo educacional. Não é aconselhamento financeiro, jurídico ou de investimento."}
+]}
