@@ -1,0 +1,9 @@
+{"theme":"royal","font":"crimson","estilo":"padrao",
+"durs":[7.31,7.63,12.59,7.31,5.31],
+"scenes":[
+{"type":"stat","img":"imagens/2026-12-04_reserva_stat_fin104.jpg","tint":0.68,"blur":8,"title":"Reserva de emergência","big":"1","unit":"mês","line":"de despesas essenciais","chips":["Aluguel","Comida","Transporte","Contas"],"foot":"Ponto de partida simples, não é regra oficial"},
+{"type":"calc","img":"imagens/2026-12-04_reserva_calc_fin105.jpg","tint":0.7,"blur":8,"title":"Como calcular","rows":[["Essencial por mês","$2.000"],["× meses","1"]],"result":["Primeira meta","$2.000"],"foot":"Exemplo ilustrativo. O seu número é só seu."},
+{"type":"cards","img":"imagens/2026-12-04_reserva_passos_fin103.jpg","tint":0.7,"blur":8,"t1":"3 passos para","t2":"começar","cards":[["1","Separe o dinheiro","Fora da conta do dia a dia,","só para imprevistos."],["2","Banco com FDIC","Confira se o banco é segurado","pelo FDIC."],["3","Automatize","Uma transferência pequena a cada","pagamento, sem depender de memória."]],"note":"FDIC: $250.000 por depositante, por banco, por categoria."},
+{"type":"rule","img":"imagens/2026-12-04_reserva_regra_fin107.jpg","tint":0.68,"blur":8,"a":"Reserva não é","b":"investimento","c":"é proteção.","w1":"Atenção: saque só em imprevisto real.","w2":"Juros de poupança podem mudar."},
+{"type":"cta","img":"imagens/2026-12-04_reserva_cta_fin108.jpg","tint":0.7,"blur":8,"a":"Salva e manda","b":"para quem está organizando","c":"as finanças nos EUA","disc":["Conteúdo educacional. Não é aconselhamento financeiro.","Valores são exemplos. Taxas e juros podem mudar.","Fonte: FDIC"]}
+]}
