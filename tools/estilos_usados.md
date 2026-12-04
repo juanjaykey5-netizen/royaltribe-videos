@@ -27,3 +27,4 @@
 2026-12-02 | fin | cinetico | mito x fato | salario nao conta no score (myFICO) | menta | fira | Diego | pulse
 2026-12-03 | bib | quiz | curiosidade (quiz) | Genesis 7:2-3 Noe: sete e sete (nao so dois de cada) | aljava | archivo | Roberta | warm
 2026-12-04 | fin | padrao | pergunta + calculo + 3 passos | reserva de emergencia (refacao) | royal | crimson | Keren | calm
+2026-12-04 | car | carrossel-foto | mito x texto + 52 dias | Neemias 6:15 e 4:6: muro construido junto (C05) | lavanda | poppins | - | -

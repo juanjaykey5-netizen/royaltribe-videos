@@ -1,0 +1,78 @@
+{
+ "theme": "lavanda",
+ "font": "poppins",
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "foto_tint": 0.5,
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "CURIOSIDADE BÍBLICA",
+   "title": "52 dias. Um muro. E ninguém fez sozinho",
+   "sub": "O que o texto de Neemias mostra sobre construir junto.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "Neemias, o grande líder, reergueu o muro de Jerusalém por conta própria.",
+   "b_label": "O QUE O TEXTO MOSTRA",
+   "b_text": "O muro foi feito por um povo inteiro, e o próprio Neemias escreve: \"edificamos\"."
+  },
+  {
+   "type": "verso",
+   "label": "NEEMIAS 6:15",
+   "text": "Acabou-se, pois, o muro aos vinte e cinco de elul, em cinquenta e dois dias.",
+   "ref": "Neemias 6:15",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "O verbo está no plural",
+   "body": "Em Neemias 4:6 está escrito: \"Assim, edificamos o muro\". O motivo vem no fim do versículo: o coração do povo se inclinava a trabalhar.",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Muita gente, muitos trechos",
+   "body": "Neemias 3 lista dezenas de grupos e famílias, cada um responsável por um trecho do muro. E havia oposição: em Neemias 4:18 os edificadores trabalhavam com a espada cingida aos lombos.",
+   "source": "Neemias 3, 4:6 e 4:18 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Pequenos trechos, obra grande",
+   "body": "O texto não diminui Neemias, que liderou e orou. Mas mostra que a obra terminou porque cada pessoa cuidou do seu pedaço. Inferência: o mesmo vale para famílias e igrejas hoje.",
+   "art": "estrela"
+  },
+  {
+   "type": "convite",
+   "title": "Quer descobrir mais assim?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Curiosidades que conectam com a sua vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Mande para quem está construindo algo junto com você. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "coracao"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C05-1.jpg",
+  "imagens/biblia/C05-2.jpg",
+  "imagens/biblia/C05-3.jpg"
+ ]
+}
