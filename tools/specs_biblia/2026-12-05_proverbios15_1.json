@@ -1,0 +1,96 @@
+{
+ "estilo": "mito",
+ "theme": "rosa-fofo",
+ "font": "anton",
+ "durs": [
+  5.64,
+  9.33,
+  5.64,
+  6.27,
+  7.63,
+  7.32
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "kin",
+   "tint": 0.45,
+   "lines": [
+    "Alguém falou",
+    "atravessado",
+    "com você?"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Antes de rebater",
+   "img": "imagens/biblia/V05-1.jpg"
+  },
+  {
+   "type": "mito",
+   "myth": "Rebater no mesmo tom",
+   "text": "A resposta branda desvia o furor",
+   "ref": "Provérbios 15:1",
+   "foot": "Almeida Revista e Corrigida (ARC)"
+  },
+  {
+   "type": "kin",
+   "tint": 0.45,
+   "lines": [
+    "Passo um:",
+    "respire",
+    "primeiro"
+   ],
+   "hl": [
+    1
+   ],
+   "img": "imagens/biblia/V05-2.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.45,
+   "lines": [
+    "Passo dois:",
+    "escolha uma",
+    "palavra mansa"
+   ],
+   "hl": [
+    2
+   ],
+   "img": "imagens/biblia/V05-2.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.45,
+   "lines": [
+    "Passo três:",
+    "converse",
+    "com calma"
+   ],
+   "hl": [
+    1
+   ],
+   "img": "imagens/biblia/V05-3.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.45,
+   "lines": [
+    "Estude a Bíblia",
+    "com o",
+    "Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "logo": true,
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local."
+   ],
+   "img": "imagens/biblia/V05-3.jpg"
+  }
+ ]
+}
