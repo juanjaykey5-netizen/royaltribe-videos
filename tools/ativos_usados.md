@@ -30,3 +30,6 @@
 2026-12-04 | fin_103.jpg | reserva de emergencia (padrao)
 2026-12-04 | fin_107.jpg | reserva de emergencia (padrao)
 2026-12-04 | fin_108.jpg | reserva de emergencia (padrao)
+2026-12-05 | V05-1.png | Proverbios 15:1 resposta branda (mito)
+2026-12-05 | V05-2.png | Proverbios 15:1 resposta branda (mito)
+2026-12-05 | V05-3.png | Proverbios 15:1 resposta branda (mito)
