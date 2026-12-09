@@ -33,3 +33,7 @@
 2026-12-05 | V05-1.png | Proverbios 15:1 resposta branda (mito)
 2026-12-05 | V05-2.png | Proverbios 15:1 resposta branda (mito)
 2026-12-05 | V05-3.png | Proverbios 15:1 resposta branda (mito)
+2026-12-09 | V07-1.png | Filipenses 4:6-7 curiosidade (cinetico)
+2026-12-09 | V07-2.png | Filipenses 4:6-7 curiosidade (cinetico)
+2026-12-09 | V07-3.png | Filipenses 4:6-7 curiosidade (cinetico)
+2026-12-09 | gancho_biblico_nascer_do_sol.mp4 | Filipenses 4:6-7 curiosidade (cinetico)
