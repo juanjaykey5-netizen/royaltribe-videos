@@ -29,3 +29,4 @@
 2026-12-04 | fin | padrao | pergunta + calculo + 3 passos | reserva de emergencia (refacao) | royal | crimson | Keren | calm
 2026-12-04 | car | carrossel-foto | mito x texto + 52 dias | Neemias 6:15 e 4:6: muro construido junto (C05) | lavanda | poppins | - | -
 2026-12-05 | bib | mito | 3 passos de aplicacao | Proverbios 15:1 (resposta branda) | rosa-fofo | anton | Will-PT | dream
+2026-12-09 | car | carrossel-foto | mito x texto + versiculo | Filipenses 4:6-7: nao termina em nao se preocupe (V07) | grafite | dmsans | - | -

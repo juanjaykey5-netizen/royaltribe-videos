@@ -1,0 +1,78 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "grafite",
+ "font": "dmsans",
+ "foto_tint": 0.5,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "Filipenses 4:6 não termina em “não se preocupe”",
+   "sub": "Veja o que vem depois do ponto e vírgula.",
+   "art": "pomba"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "A Bíblia só manda parar de se preocupar, e pronto.",
+   "b_label": "O QUE O TEXTO DIZ",
+   "b_text": "Ele aponta um caminho: levar tudo a Deus em oração, com súplicas e ação de graças."
+  },
+  {
+   "type": "verso",
+   "label": "FILIPENSES 4:6-7",
+   "text": "Não estejais inquietos por coisa alguma; antes, as vossas petições sejam em tudo conhecidas diante de Deus, pela oração e súplicas, com ação de graças. E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus.",
+   "ref": "Filipenses 4:6-7",
+   "foot": "Almeida Revista e Corrigida"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "A palavra “antes” muda tudo",
+   "body": "Depois do ponto e vírgula, o texto não deixa o leitor sozinho com a inquietação: ele diz o que fazer com ela, apresentar as petições a Deus. E, no versículo 7, quem guarda o coração é a paz de Deus.",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Escrito por quem estava preso",
+   "body": "Paulo fala das suas prisões nesta mesma carta (Filipenses 1:7 e 1:13). O convite para orar não vem de alguém sem problemas, e sim de alguém que também enfrentava dias difíceis.",
+   "source": "Filipenses 1:7, 1:13 e 4:6-7 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Não é fingir que está tudo bem",
+   "body": "O texto não pede para negar o que você sente: ele mostra para onde levar o que pesa. Se a inquietação for muito grande, busque também apoio de alguém de confiança e de um profissional.",
+   "art": "sol"
+  },
+  {
+   "type": "convite",
+   "title": "Quer descobrir mais assim?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Curiosidades que conectam com a sua vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Envie para alguém que precisa de um versículo hoje. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "coracao"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/V07-1.jpg",
+  "imagens/biblia/V07-2.jpg",
+  "imagens/biblia/V07-3.jpg"
+ ]
+}
