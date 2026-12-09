@@ -1,0 +1,84 @@
+{
+ "theme": "oceano",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CARTÃO DE CRÉDITO",
+   "l1": "Pagou quase tudo da fatura?",
+   "hl": "Os juros podem voltar",
+   "sub": "Arraste e entenda a carência"
+  },
+  {
+   "type": "alert",
+   "tag": "FATO 1",
+   "title": "Carência só vale pagando tudo",
+   "body": [
+    "Carência é o prazo entre o fechamento da fatura e o vencimento.",
+    "Pagando o saldo total até o vencimento, em geral não há juros nas compras."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Pagar quase tudo não basta",
+   "body": [
+    "Sem pagar o saldo por inteiro, os juros incidem sobre a parte não paga.",
+    "Você pode perder a carência também no mês seguinte."
+   ]
+  },
+  {
+   "type": "alert",
+   "tag": "ATENÇÃO",
+   "title": "Saque no cartão não tem carência",
+   "body": [
+    "A carência costuma valer só para compras.",
+    "Saques em dinheiro geralmente rendem juros desde o dia da operação."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Juros correm todos os dias",
+   "body": [
+    "Muitas empresas calculam sobre o saldo médio diário.",
+    "Sem carência, pagar antes do vencimento reduz os juros."
+   ]
+  },
+  {
+   "type": "alert",
+   "tag": "NÚMERO OFICIAL",
+   "title": "Taxa média passa de 22% ao ano",
+   "body": [
+    "O Federal Reserve mostra 22,36% ao ano em contas com juros (3º tri de 2026).",
+    "A sua taxa pode ser outra: confira o APR na fatura."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Pagou acima do mínimo? Vai pro mais caro",
+   "body": [
+    "O valor acima do mínimo vai, em geral, primeiro ao saldo com a maior taxa."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Checklist da fatura",
+   "items": [
+    "Veja o saldo total e o vencimento",
+    "Pague o total para manter a carência",
+    "Evite saques em dinheiro no cartão",
+    "Confira o APR na sua fatura"
+   ]
+  },
+  {
+   "type": "cta",
+   "l1": "Quer organizar suas finanças?",
+   "hl": "Fale conosco",
+   "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.",
+   "kw": "CONSULTORIA",
+   "disc": "Fontes: CFPB e Federal Reserve (G.19, dez/2026). Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."
+  }
+ ]
+}
