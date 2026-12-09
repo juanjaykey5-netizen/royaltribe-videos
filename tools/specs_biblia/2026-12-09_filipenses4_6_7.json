@@ -1,0 +1,94 @@
+{
+ "estilo": "cinetico",
+ "theme": "oceano",
+ "font": "dmsans",
+ "durs": [
+  12.59,
+  7.81,
+  4.83,
+  5.15,
+  7.95
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V07-1.jpg",
+   "tint": 0.5,
+   "size": 118,
+   "lines": [
+    "Não estejais",
+    "inquietos",
+    "por coisa",
+    "alguma"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Filipenses 4:6 (ARC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V07-3.jpg",
+   "tint": 0.5,
+   "size": 108,
+   "lines": [
+    "A paz de Deus",
+    "excede todo",
+    "o entendimento"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "Filipenses 4:7 (ARC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/biblia/V07-2.jpg",
+   "tint": 0.5,
+   "size": 118,
+   "lines": [
+    "Paulo fala",
+    "das suas",
+    "prisões"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Filipenses 1:13 (ARC)"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 112,
+   "lines": [
+    "Leve o peso",
+    "a Deus",
+    "em oração"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "e busque apoio na igreja"
+  },
+  {
+   "type": "kin",
+   "lines": [
+    "Estude a Bíblia",
+    "com o",
+    "Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "size": 96,
+   "logo": true,
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local"
+   ]
+  }
+ ]
+}
