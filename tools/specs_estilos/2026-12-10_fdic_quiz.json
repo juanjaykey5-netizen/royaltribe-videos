@@ -1,0 +1,89 @@
+{
+ "estilo": "quiz",
+ "theme": "ameixa",
+ "font": "oswald",
+ "durs": [
+  9.95,
+  7.47,
+  7.89,
+  8.2,
+  4.73
+ ],
+ "scenes": [
+  {
+   "type": "quizq",
+   "label": "QUIZ DE FINANÇAS",
+   "img": "imagens/2026-12-10_fdic_quiz_fin186.jpg",
+   "tint": 0.7,
+   "q": "Quanto o seguro FDIC protege no banco?",
+   "opts": [
+    "$100 mil",
+    "$250 mil",
+    "Tudo o que tiver"
+   ]
+  },
+  {
+   "type": "quizans",
+   "img": "imagens/2026-12-10_fdic_resposta_fin101.jpg",
+   "tint": 0.72,
+   "q": "Quanto o seguro FDIC protege no banco?",
+   "opts": [
+    "$100 mil",
+    "$250 mil",
+    "Tudo o que tiver"
+   ],
+   "correct": 1,
+   "text": "Por pessoa, por banco e por tipo de conta",
+   "ref": "Fonte: FDIC"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-10_fdic_naocobre_fin181.jpg",
+   "tint": 0.7,
+   "lines": [
+    "NÃO COBRE:",
+    "ações e fundos",
+    "cripto",
+    "seguro de vida"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 112,
+   "sub": "nem anuidades, mesmo compradas no banco"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-10_fdic_automatico_fin180.jpg",
+   "tint": 0.7,
+   "lines": [
+    "AUTOMÁTICO",
+    "conta corrente",
+    "poupança e CD"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 118,
+   "sub": "só em banco segurado: confira antes"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-10_fdic_cta_fin185.jpg",
+   "tint": 0.68,
+   "lines": [
+    "SALVE E MANDE",
+    "para quem organiza",
+    "as finanças nos EUA"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 100,
+   "logo": true,
+   "disc": [
+    "Conteúdo educacional, não é aconselhamento financeiro."
+   ]
+  }
+ ]
+}
