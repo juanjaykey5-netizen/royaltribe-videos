@@ -1,0 +1,79 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "esmeralda",
+ "font": "merriweather",
+ "foto_tint": 0.63,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "Graça não é prêmio para quem se comporta bem",
+   "sub": "O que Efésios 2 diz sobre graça, em duas frases.",
+   "art": "estrela"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "Deus dá a graça para quem já fez por merecer.",
+   "b_label": "O QUE O TEXTO DIZ",
+   "b_text": "A graça é dom de Deus, recebido por meio da fé, e não vem das obras."
+  },
+  {
+   "type": "verso",
+   "label": "EFÉSIOS 2:8-9",
+   "text": "Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus. Não vem das obras, para que ninguém se glorie.",
+   "ref": "Efésios 2:8-9",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "E as boas obras?",
+   "body": "Elas aparecem logo depois. O versículo 10 diz que fomos criados em Cristo Jesus para as boas obras. No texto, elas vêm como caminho de quem já recebeu a graça, não como pagamento por ela.",
+   "art": "ovelha"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Graça é favor, é presente",
+   "body": "A palavra grega traduzida por graça é charis, ligada à ideia de favor e presente. Nos versículos 4 e 5, Paulo lembra que Deus, rico em misericórdia, nos deu vida com Cristo. Resumo nosso do texto.",
+   "source": "Efésios 2:4-10 (ARC); Strong G5485 (charis)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Você não precisa chegar pronto",
+   "body": "Se a graça fosse prêmio, ninguém se sentiria digno de se aproximar de Deus. O texto diz o contrário: é dom. Por isso ninguém se gloria, e ninguém fica de fora por não ser bom o bastante.",
+   "art": "arca"
+  },
+  {
+   "type": "convite",
+   "title": "Quer estudar Efésios com a gente?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Curiosidades que conectam com a sua vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Envie para alguém que acha que precisa merecer o amor de Deus. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Conteúdo cristão e educativo. Texto bíblico: Almeida Revista e Corrigida. Reflexão pessoal, não substitui a sua igreja local.",
+   "art": "coracao"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C08-1.jpg",
+  "imagens/biblia/C08-2.jpg",
+  "imagens/biblia/C08-3.jpg"
+ ]
+}
