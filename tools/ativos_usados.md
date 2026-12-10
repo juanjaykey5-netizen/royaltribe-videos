@@ -37,3 +37,9 @@
 2026-12-09 | V07-2.png | Filipenses 4:6-7 curiosidade (cinetico)
 2026-12-09 | V07-3.png | Filipenses 4:6-7 curiosidade (cinetico)
 2026-12-09 | gancho_biblico_nascer_do_sol.mp4 | Filipenses 4:6-7 curiosidade (cinetico)
+2026-12-10 | gancho_imigrante_banco.mp4 | quiz: seguro FDIC
+2026-12-10 | fin_186.jpg | quiz: seguro FDIC
+2026-12-10 | fin_101.jpg | quiz: seguro FDIC
+2026-12-10 | fin_181.jpg | quiz: seguro FDIC
+2026-12-10 | fin_180.jpg | quiz: seguro FDIC
+2026-12-10 | fin_185.jpg | quiz: seguro FDIC

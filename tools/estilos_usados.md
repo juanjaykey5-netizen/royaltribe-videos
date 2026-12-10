@@ -31,3 +31,4 @@
 2026-12-05 | bib | mito | 3 passos de aplicacao | Proverbios 15:1 (resposta branda) | rosa-fofo | anton | Will-PT | dream
 2026-12-09 | car | carrossel-foto | mito x texto + versiculo | Filipenses 4:6-7: nao termina em nao se preocupe (V07) | grafite | dmsans | - | -
 2026-12-09 | bib | cinetico | curiosidade (contexto) | Filipenses 4:6-7 (nao estejais inquietos; Paulo e suas prisoes, Fp 1:13) | oceano | dmsans | Diego | jazz
+2026-12-10 | fin | quiz | quiz + alerta + checklist | seguro FDIC: quanto do dinheiro no banco e protegido | ameixa | oswald | Roberta | lofi
