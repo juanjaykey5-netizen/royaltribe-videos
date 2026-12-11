@@ -1,0 +1,15 @@
+{
+ "theme": "por-do-sol",
+ "font": "montserrat",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type": "cover", "kicker": "DÍVIDAS", "l1": "Várias dívidas ao mesmo tempo?", "hl": "Qual pagar primeiro", "sub": "Arraste: 2 métodos citados pelo CFPB"},
+  {"type": "alert", "tag": "ANTES DE TUDO", "title": "Saiba exatamente o que você deve", "body": ["Junte as faturas: saldo, juros e data de cada uma.", "Entender o que deve, e quando, ajuda a organizar."]},
+  {"type": "alert", "tag": "REGRA DE OURO", "title": "Mínimo em dia em todas", "body": ["Continue pagando o mínimo de todas as dívidas.", "Atrasar pode gerar multa e pesar no seu score."]},
+  {"type": "tip", "n": 1, "title": "Bola de neve: a menor primeiro", "body": ["O dinheiro extra vai para a dívida de menor saldo.", "Quitou? Esse valor passa para a próxima menor."]},
+  {"type": "tip", "n": 2, "title": "Avalanche: os maiores juros primeiro", "body": ["O extra vai para a dívida com a maior taxa de juros.", "Segundo o CFPB, pode economizar dinheiro no longo prazo."]},
+  {"type": "alert", "tag": "ATENÇÃO", "title": "Bola de neve pode custar mais", "body": ["O CFPB alerta: focar na menor pode sair mais caro.", "Em troca, as vitórias rápidas ajudam a manter o ritmo."]},
+  {"type": "compare", "title": "Qual combina com você?", "a": {"h": "Bola de neve", "items": ["Menor saldo primeiro", "Vitórias rápidas", "Pode pagar mais juros"]}, "b": {"h": "Avalanche", "items": ["Maior juro primeiro", "Tende a economizar", "Pede mais paciência"]}},
+  {"type": "cta", "l1": "Quer um plano para suas dívidas?", "hl": "Fale conosco", "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.", "kw": "CONSULTORIA", "disc": "Fontes: CFPB (consumerfinance.gov) e myFICO. Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
