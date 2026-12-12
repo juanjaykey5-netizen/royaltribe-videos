@@ -1,0 +1,87 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "royal",
+ "font": "fira",
+ "foto_tint": 0.62,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "seam_art": [
+  "sol",
+  "pomba",
+  "estrela",
+  "coracao"
+ ],
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "Antes de Israel ter rei, uma mulher julgava o povo",
+   "sub": "E o lugar onde ela atendia não era um palácio.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS IMAGINAM",
+   "a_text": "Débora foi uma guerreira que venceu o inimigo de espada na mão.",
+   "b_label": "O QUE O TEXTO DIZ",
+   "b_text": "Ela era profetisa e julgava Israel. Chamou Baraque e foi com ele até Quedes."
+  },
+  {
+   "type": "verso",
+   "label": "JUÍZES 4:4-5",
+   "text": "E Débora, mulher profetisa, mulher de Lapidote, julgava a Israel naquele tempo. E habitava debaixo das palmeiras de Débora, entre Ramá e Betel, nas montanhas de Efraim; e os filhos de Israel subiam a ela a juízo.",
+   "ref": "Juízes 4:4-5",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "A honra foi para outra mulher",
+   "body": "Débora avisou Baraque: a honra daquele caminho não seria dele, porque o Senhor entregaria Sísera à mão de uma mulher. No fim do capítulo, essa mulher é Jael.",
+   "source": "Juízes 4:9 e 4:17-22 (resumo nosso)"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "O tempo dos juízes",
+   "body": "Ainda não havia rei. Deus levantava juízes para livrar o povo. Na época de Débora, o opressor era Jabim, rei de Canaã, e Sísera comandava o seu exército, com novecentos carros de ferro.",
+   "source": "Juízes 2:16 e 4:2-3 (ARC)",
+   "art": "estrela"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Liderar também é encorajar",
+   "body": "Baraque só quis ir se Débora fosse junto. Ela foi. E disse a ele: Levanta-te. Pergunte-se: quem precisa da sua presença e de uma palavra firme hoje? (aplicação nossa)",
+   "source": "Juízes 4:8-9 e 4:14 (ARC)",
+   "art": "pomba"
+  },
+  {
+   "type": "convite",
+   "title": "Quer conhecer mais mulheres da Bíblia?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Contexto que faz a história ganhar vida",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve e compartilhe",
+   "sub": "Envie para uma mulher que lidera, cuida e encoraja. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Reflexão cristã e educativa. Texto bíblico: Almeida Revista e Corrigida. Não substitui a sua igreja local.",
+   "art": "coracao"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C09-1.jpg",
+  "imagens/biblia/C09-2.jpg",
+  "imagens/biblia/C09-3.jpg"
+ ]
+}
