@@ -47,7 +47,7 @@ def stat(sp):
         T(img, sp['title'], W / 2, 300, 76, WHITE, a=eo3(pr(t, 0.1, 0.4)))
         pop(img, sp['big'], 560, 230, GOLD, t, 0.5)
         T(img, sp['unit'], W / 2, 735, 90, WHITE, a=eo3(pr(t, 1.2, 0.4)))
-        T(img, sp['line'], W / 2, 850, 46, MUTED, a=eo3(pr(t, 1.6, 0.4)), font='Poppins-Medium')
+        T(img, sp['line'], W / 2, 850, 46, WHITE if sp.get('bright') else MUTED, a=eo3(pr(t, 1.6, 0.4)), font='Poppins-Medium')
         chips = sp['chips']
         for i, c in enumerate(chips):
             t0 = 2.6 + 0.8 * i; a = eo3(pr(t, t0, 0.4)); s = eob(pr(t, t0, 0.5))
@@ -64,14 +64,14 @@ def calc(sp):
         for i, (lab, val) in enumerate(rows):
             t0 = 0.9 + 1.3 * i; a = eo3(pr(t, t0, 0.4)); y = 560 + i * 230
             RR(img, (100, y - 80, 980, y + 80), 40, (255, 255, 255, 30), a=a)
-            T(img, lab, 140, y, 42, WHITE, a=a, anchor='lm', font='Poppins-Medium')
+            T(img, lab, 140, y, sp.get('labsize', 42), WHITE, a=a, anchor='lm', font='Poppins-Medium')
             T(img, val, 940, y, 64, TEAL, a=a, anchor='rm')
         a = eo3(pr(t, 3.6, 0.4)); d = ImageDraw.Draw(img)
         if a * M.G > 0.3: d.line([(100, 960), (980, 960)], fill=GOLD, width=6)
         rl, rv = sp['result']
         T(img, rl, W / 2, 1030, 48, WHITE, a=a)
         pop(img, rv, 1180, 190, GOLD, t, 4.2)
-        T(img, sp['foot'], W / 2, 1400, 36, MUTED, a=eo3(pr(t, 5.6, 0.5)), font='Poppins-Medium')
+        T(img, sp['foot'], W / 2, 1400, sp.get('footsize', 36), WHITE if sp.get('footsize') else MUTED, a=eo3(pr(t, 5.6, 0.5)), font='Poppins-Medium')
     return f
 
 def cards(sp):
@@ -86,24 +86,24 @@ def cards(sp):
             RR(img, (x0, y0, x0 + 14, y0 + 250), 7, GOLD + (255,), a=a)
             circle(img, x0 + 100, y0 + 125, 52, GOLD, a=a)
             T(img, n, x0 + 100, y0 + 122, 60, M.BG0, a=a, shadow=False)
-            T(img, ti, x0 + 185, y0 + 62, 46, WHITE, a=a, anchor='lm')
-            T(img, l1, x0 + 185, y0 + 140, 34, MUTED, a=a, anchor='lm', font='Poppins-Medium')
-            T(img, l2, x0 + 185, y0 + 190, 34, MUTED, a=a, anchor='lm', font='Poppins-Medium')
+            T(img, ti, x0 + 185, y0 + 62, sp.get('tisize', 46), WHITE, a=a, anchor='lm')
+            T(img, l1, x0 + 185, y0 + 140, sp.get('lsize', 34), WHITE if sp.get('lsize') else MUTED, a=a, anchor='lm', font='Poppins-Medium')
+            T(img, l2, x0 + 185, y0 + 192, sp.get('lsize', 34), WHITE if sp.get('lsize') else MUTED, a=a, anchor='lm', font='Poppins-Medium')
         nb = eo3(pr(t, 8.4, 0.5))
         RR(img, (90, 1400, 990, 1500), 50, None, a=nb, outline=TEAL, width=4)
-        T(img, sp['note'], W / 2, 1450, 36, TEAL, a=nb)
+        T(img, sp['note'], W / 2, 1450, sp.get('notesize', 36), TEAL, a=nb)
     return f
 
 def rule(sp):
     def f(img, t):
-        T(img, 'REGRA DE OURO', W / 2, 430, 54, GOLD, a=eo3(pr(t, 0.1, 0.4)))
+        T(img, sp.get('label', 'REGRA DE OURO'), W / 2, 430, 54, GOLD, a=eo3(pr(t, 0.1, 0.4)))
         pop(img, sp['a'], 620, 104, WHITE, t, 0.5)
         pop(img, sp['b'], 800, 90, WHITE, t, 1.5)
         pop(img, sp['c'], 920, 104, GOLD, t, 2.2)
         w = eo3(pr(t, 3.2, 0.5))
         RR(img, (80, 1130, 1000, 1360), 36, (255, 110, 110, 40), a=w, outline=RED, width=4)
-        T(img, sp['w1'], W / 2, 1210, 40, RED, a=w)
-        T(img, sp['w2'], W / 2, 1290, 36, WHITE, a=w, font='Poppins-Medium')
+        T(img, sp['w1'], W / 2, 1210, sp.get('w1size', 40), RED, a=w)
+        T(img, sp['w2'], W / 2, 1290, sp.get('w2size', 36), WHITE, a=w, font='Poppins-Medium')
     return f
 
 def cta(sp):
@@ -115,7 +115,7 @@ def cta(sp):
         if BRAND_NAME: T(img, BRAND_NAME, W / 2, 1250, 46, M.LIGHT, a=eo3(pr(t, 2.0, 0.5)))
         da = eo3(pr(t, 2.8, 0.5))
         for i, ln in enumerate(sp['disc']):
-            T(img, ln, W / 2, 1350 + 50 * i, 32, MUTED, a=da, font='Poppins-Medium')
+            T(img, ln, W / 2, 1350 + 50 * i, sp.get('discsize', 32), WHITE if sp.get('discsize') else MUTED, a=da, font='Poppins-Medium')
     return f
 
 def verse(sp):

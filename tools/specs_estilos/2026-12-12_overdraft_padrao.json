@@ -1,0 +1,115 @@
+{
+ "theme": "menta",
+ "font": "nunito",
+ "estilo": "padrao",
+ "durs": [
+  9.8,
+  6.53,
+  7.31,
+  8.2,
+  4.84
+ ],
+ "scenes": [
+  {
+   "type": "calc",
+   "img": "imagens/2026-12-12_overdraft_calc_fin191.jpg",
+   "tint": 0.7,
+   "blur": 8,
+   "title": "Overdraft",
+   "rows": [
+    [
+     "Tarifa (muitos bancos)",
+     "$30+"
+    ],
+    [
+     "Cobranças",
+     "× 3"
+    ]
+   ],
+   "result": [
+    "Você pode pagar",
+    "$90+"
+   ],
+   "foot": "Exemplo. A tarifa varia por banco.",
+   "labsize": 50,
+   "footsize": 46
+  },
+  {
+   "type": "stat",
+   "img": "imagens/2026-12-12_overdraft_autorizou_fin102.jpg",
+   "tint": 0.7,
+   "blur": 8,
+   "title": "Débito e caixa",
+   "big": "SÓ",
+   "unit": "se autorizou",
+   "line": "e você pode cancelar a autorização",
+   "chips": [
+    "Caixa eletrônico",
+    "Débito avulso"
+   ],
+   "foot": "",
+   "bright": true
+  },
+  {
+   "type": "cards",
+   "img": "imagens/2026-12-12_overdraft_passos_fin176.jpg",
+   "tint": 0.7,
+   "blur": 8,
+   "t1": "3 passos para",
+   "t2": "se proteger",
+   "cards": [
+    [
+     "1",
+     "Cancele",
+     "a autorização de overdraft",
+     "no app ou no banco."
+    ],
+    [
+     "2",
+     "Ligue o alerta",
+     "Aviso de saldo baixo",
+     "por e-mail ou mensagem."
+    ],
+    [
+     "3",
+     "Pergunte o custo",
+     "de cobrir pela poupança:",
+     "pode ter tarifa."
+    ]
+   ],
+   "note": "Regras e tarifas variam por banco.",
+   "tisize": 60,
+   "lsize": 46,
+   "notesize": 42
+  },
+  {
+   "type": "rule",
+   "img": "imagens/2026-12-12_overdraft_atencao_fin109.jpg",
+   "tint": 0.7,
+   "blur": 8,
+   "a": "Sem autorização,",
+   "b": "o cartão costuma",
+   "c": "ser recusado.",
+   "w1": "Cheques e débitos automáticos",
+   "w2": "ainda podem gerar tarifa.",
+   "label": "TEM UM PORÉM",
+   "w1size": 50,
+   "w2size": 50
+  },
+  {
+   "type": "cta",
+   "img": "imagens/2026-12-12_overdraft_cta_fin106.jpg",
+   "tint": 0.7,
+   "blur": 8,
+   "a": "Salve e mande",
+   "b": "para quem está organizando",
+   "c": "as finanças nos EUA",
+   "disc": [
+    "Conteúdo educacional. Não é aconselhamento financeiro.",
+    "Tarifas e regras variam por banco.",
+    "Fonte: CFPB"
+   ],
+   "discsize": 36
+  }
+ ]
+}
