@@ -43,3 +43,9 @@
 2026-12-10 | fin_181.jpg | quiz: seguro FDIC
 2026-12-10 | fin_180.jpg | quiz: seguro FDIC
 2026-12-10 | fin_185.jpg | quiz: seguro FDIC
+2026-12-12 | gancho_familia_cozinha.mp4 | overdraft (padrao)
+2026-12-12 | fin_191.jpg | overdraft (padrao)
+2026-12-12 | fin_102.jpg | overdraft (padrao)
+2026-12-12 | fin_176.jpg | overdraft (padrao)
+2026-12-12 | fin_109.jpg | overdraft (padrao)
+2026-12-12 | fin_106.jpg | overdraft (padrao)

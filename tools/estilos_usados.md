@@ -34,3 +34,4 @@
 2026-12-10 | fin | quiz | quiz + alerta + checklist | seguro FDIC: quanto do dinheiro no banco e protegido | ameixa | oswald | Roberta | lofi
 2026-12-10 | car | carrossel-foto | mito x texto + versiculo | Efesios 2:8-9: graca e dom, nao premio (C08) | esmeralda | merriweather | - | -
 2026-12-11 | car | padrao | metodo x metodo + compare | dividas: bola de neve x avalanche (CFPB) | por-do-sol | montserrat | - | -
+2026-12-12 | fin | padrao | alerta + cálculo + 3 passos | overdraft: tarifa por saldo insuficiente e como cancelar a autorização (CFPB) | menta | nunito | Keren | groove
