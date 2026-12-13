@@ -1,0 +1,14 @@
+{
+ "theme": "lavanda",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type": "cover", "kicker": "IMPOSTOS NOS EUA", "l1": "Seu ITIN pode", "hl": "vencer em 31/12", "sub": "Veja a regra do IRS antes de declarar"},
+  {"type": "alert", "tag": "A REGRA", "title": "3 anos sem uso e ele vence", "body": ["Vale para quem não apareceu em declaração federal por 3 anos seguidos.", "Vence em 31 de dezembro do 3º ano sem uso.", "De antes de 2013 e nunca renovado: já venceu."]},
+  {"type": "tip", "n": 1, "title": "Confira seus últimos 3 anos", "body": ["Olhe suas declarações federais recentes.", "Seu ITIN apareceu em pelo menos uma delas?"]},
+  {"type": "alert", "tag": "ATENÇÃO", "title": "ITIN vencido pode atrasar tudo", "body": ["Segundo o IRS, a declaração com ITIN vencido pode atrasar.", "Se ele não vai entrar em declaração, não precisa renovar agora."]},
+  {"type": "tip", "n": 2, "title": "Como renovar", "body": ["Formulário W-7, marcando a opção de renovação.", "Em regra, vai junto com a declaração federal.", "Correio, centro do IRS com hora marcada ou agente credenciado."]},
+  {"type": "tip", "n": 3, "title": "Cuidado com os documentos", "body": ["Passaporte válido serve sozinho na maioria dos casos.", "Envie o original ou cópia certificada pelo órgão emissor.", "Cópia autenticada em cartório, em regra, não é aceita."]},
+  {"type": "list", "title": "Salve o checklist", "items": ["Conferir os últimos 3 anos", "Separar o passaporte válido", "W-7 + declaração federal", "Prazo do IRS: cerca de 7 semanas", "15/jan a 30/abr: 9 a 11 semanas"]},
+  {"type": "cta", "l1": "Quer organizar suas finanças?", "hl": "Fale conosco", "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.", "kw": "CONSULTORIA", "disc": "Fontes: IRS (Topic 857, How to apply for an ITIN e instruções do Form W-7). Conteúdo educacional, não é aconselhamento fiscal, jurídico ou financeiro."}
+ ]
+}
