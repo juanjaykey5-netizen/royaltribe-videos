@@ -1,0 +1,87 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "grafite",
+ "font": "crimson",
+ "foto_tint": 0.5,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "seam_art": [
+  "pomba",
+  "nuvem",
+  "coracao",
+  "sol"
+ ],
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "O Pai Nosso não começa pelo que você precisa",
+   "sub": "Repare na ordem das frases em Mateus 6.",
+   "art": "biblia"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS IMAGINAM",
+   "a_text": "Orar é começar apresentando a minha lista de pedidos.",
+   "b_label": "O QUE O TEXTO MOSTRA",
+   "b_text": "Jesus começa pelo Pai: o nome, o Reino e a vontade dele. Depois vêm pão, perdão e livramento."
+  },
+  {
+   "type": "verso",
+   "label": "MATEUS 6:9-13",
+   "text": "Pai nosso, que estás nos céus, santificado seja o teu nome. Venha o teu Reino. Seja feita a tua vontade, tanto na terra como no céu. O pão nosso de cada dia dá-nos hoje. Perdoa-nos as nossas dívidas, assim como nós perdoamos aos nossos devedores. E não nos induzas à tentação, mas livra-nos do mal; porque teu é o Reino, e o poder, e a glória, para sempre. Amém!",
+   "ref": "Mateus 6:9-13",
+   "foot": "Almeida Revista e Corrigida"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "Primeiro, o Pai",
+   "body": "Santificado seja o teu nome. Venha o teu Reino. Seja feita a tua vontade. São três frases voltadas para Deus antes de o pão aparecer.",
+   "source": "Mateus 6:9-11 (ARC)",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Antes da oração",
+   "body": "É o Sermão do Monte. Jesus alerta contra orar para ser visto e diz que o Pai \"sabe o que vos é necessário antes de vós lho pedirdes\".",
+   "source": "Mateus 5:1-2 e 6:5-8 (ARC)",
+   "art": "estrela"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Pão nosso, e não meu",
+   "body": "Nosso, nos, nós: a oração fala no plural. Quem ora assim pede pão, perdão e livramento lembrando também dos outros. (aplicação nossa)",
+   "source": "Mateus 6:11-13 (ARC)",
+   "art": "coracao"
+  },
+  {
+   "type": "convite",
+   "title": "Quer estudar o Sermão do Monte?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Contexto que faz cada frase ganhar sentido",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve para orar com calma",
+   "sub": "Envie para alguém que ora essa oração com você. Siga o Aljava GC para a próxima curiosidade.",
+   "aviso": "Reflexão cristã e educativa. Texto bíblico: Almeida Revista e Corrigida. Não substitui a sua igreja local.",
+   "art": "sol"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C10-1.jpg",
+  "imagens/biblia/C10-2.jpg",
+  "imagens/biblia/C10-3.jpg"
+ ]
+}

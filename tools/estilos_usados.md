@@ -38,3 +38,4 @@
 2026-12-12 | car | carrossel-foto | mito x texto + versiculo | Debora juiza de Israel, Juizes 4:4-5 (C09) | royal | fira | - | -
 2026-12-13 | car | carrossel-padrao | regra + 3 passos + checklist | ITIN: vencimento por falta de uso e renovacao (IRS) | lavanda | montserrat | - | -
 2026-12-14 | fin | mito | mito x fato | cartão: pagar só o mínimo e saldo no score (CFPB) | rosa-fofo | archivo | Will-PT | bright
+2026-12-14 | car | carrossel-foto | mito x texto + versiculo | Pai Nosso: o que vem antes do pao, Mateus 6:9-13 (C10) | grafite | crimson | - | -
