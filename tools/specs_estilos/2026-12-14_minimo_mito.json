@@ -1,0 +1,86 @@
+{
+ "estilo": "mito",
+ "theme": "rosa-fofo",
+ "font": "archivo",
+ "durs": [
+  7.39,
+  7.24,
+  8.52,
+  7.16,
+  4.84
+ ],
+ "scenes": [
+  {
+   "type": "mito",
+   "img": "imagens/2026-12-14_minimo_mito1_fin173.jpg",
+   "tint": 0.72,
+   "myth": "Pagando o mínimo não tem juros",
+   "text": "O que sobra continua com juros",
+   "ref": "Fonte: CFPB",
+   "tfact": 2.9,
+   "tlabel": "O QUE É VERDADE"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-14_minimo_calc_fin133.jpg",
+   "tint": 0.7,
+   "lines": [
+    "US$ 2.000",
+    "a 24% ao ano",
+    "≈ US$ 40",
+    "de juros por mês"
+   ],
+   "hl": [
+    2
+   ],
+   "size": 96,
+   "sub": "exemplo: sua taxa pode ser outra"
+  },
+  {
+   "type": "mito",
+   "img": "imagens/2026-12-14_minimo_score_fin113.jpg",
+   "tint": 0.7,
+   "myth": "Deixar saldo no cartão sobe o score",
+   "text": "Não precisa. Pagar tudo, em dia, ajuda",
+   "ref": "Fonte: CFPB",
+   "tfact": 3.7,
+   "tlabel": "O QUE É VERDADE"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-14_minimo_fatura_fin196.jpg",
+   "tint": 0.72,
+   "lines": [
+    "OLHE A FATURA",
+    "tempo pagando",
+    "só o mínimo",
+    "e quanto pagar",
+    "para quitar",
+    "em 3 anos"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 84
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-14_minimo_cta_fin183.jpg",
+   "tint": 0.7,
+   "lines": [
+    "SALVE E MANDE",
+    "para quem",
+    "organiza as",
+    "finanças nos EUA"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 84,
+   "logo": true,
+   "disc": [
+    "Conteúdo educacional, não é aconselhamento financeiro."
+   ]
+  }
+ ]
+}

@@ -113,6 +113,7 @@ def xmark(img, cx, cy, s, p, col, w=14):
 
 def mito(sp, d):
     RED = M.RED
+    foto = bool(sp.get('img'))   # com foto de fundo (escurecida) a metade de baixo usa texto claro
     def f(img, t):
         # topo (fundo escuro): o que dizem. src y 235..1600 -> quadro 320 + (y-235)*.77; divisao em src y ~ 870
         T(img, 'O QUE DIZEM', W / 2, 420, 40, M.MUTED, a=eo3(pr(t, 0.1, 0.4)), font='Poppins-Medium')
@@ -125,16 +126,17 @@ def mito(sp, d):
             dd.line([(150, ymid), (150 + 780 * sp_, ymid)], fill=RED, width=10)
         xmark(img, W / 2, 770, 38, pr(t, 2.2, 0.6), RED)
         # base (fundo creme): o que esta escrito
-        t3 = 3.0
-        T(img, 'O QUE ESTÁ ESCRITO', W / 2, 1000, 40, M.BG1, a=eo3(pr(t, t3, 0.4)), font='Poppins-Medium', shadow=False)
+        t3 = sp.get('tfact', 3.0)
+        T(img, sp.get('tlabel', 'O QUE ESTÁ ESCRITO'), W / 2, 1000, 40, M.GOLD if foto else M.BG1, a=eo3(pr(t, t3, 0.4)), font='Poppins-Medium', shadow=foto)
         tl = wrap(sp['text'], 'Poppins-Bold', 76, 840)
-        a = eo3(pr(t, t3 + 0.3, 0.5)); lines_block(img, tl, W / 2, 1130, 76, M.BG0, a)
-        circle(img, W / 2, 1345, 46, M.TEAL, a=eo3(pr(t, t3 + 1.2, 0.4)))
-        M.check(img, W / 2, 1347, 44, pr(t, t3 + 1.4, 0.6), color=M.BG0, w=10)
-        RR(img, (270, 1425, 810, 1515), 45, M.BG0 + (255,), a=eo3(pr(t, t3 + 1.8, 0.5)))
-        T(img, sp['ref'], W / 2, 1470, 42, M.GOLD, a=eo3(pr(t, t3 + 1.8, 0.5)), shadow=False)
+        a = eo3(pr(t, t3 + 0.3, 0.5)); lines_block(img, tl, W / 2, 1110, 72, M.WHITE if foto else M.BG0, a, step=88)
+        if foto and t > t3: RR(img, (240, 912, 840, 920), 4, M.GOLD + (255,), a=eo3(pr(t, t3, 0.4)))
+        circle(img, W / 2, 1345 + (40 if foto and len(tl) > 2 else 0), 46, M.TEAL, a=eo3(pr(t, t3 + 1.2, 0.4)))
+        M.check(img, W / 2, 1347 + (40 if foto and len(tl) > 2 else 0), 44, pr(t, t3 + 1.4, 0.6), color=M.BG0, w=10)
+        RR(img, (270, 1425, 810, 1515), 45, (M.GOLD if foto else M.BG0) + (255,), a=eo3(pr(t, t3 + 1.8, 0.5)))
+        T(img, sp['ref'], W / 2, 1470, 42, M.BG0 if foto else M.GOLD, a=eo3(pr(t, t3 + 1.8, 0.5)), shadow=False)
         if sp.get('foot'):
-            T(img, sp['foot'], W / 2, 1555, 30, M.BG1, a=eo3(pr(t, t3 + 2.2, 0.5)), font='Poppins-Medium', shadow=False)
+            T(img, sp['foot'], W / 2, 1555, 30, M.MUTED if foto else M.BG1, a=eo3(pr(t, t3 + 2.2, 0.5)), font='Poppins-Medium', shadow=False)
     return f
 
 
