@@ -1,0 +1,15 @@
+{
+ "theme": "oceano",
+ "font": "poppins",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type": "cover", "kicker": "DINHEIRO NO APP", "l1": "Saldo no Venmo ou Cash App", "hl": "tem seguro do FDIC?", "sub": "Nem sempre. Arraste e confira"},
+  {"type": "alert", "tag": "O PONTO", "title": "App de pagamento não é banco", "body": ["O CFPB cita PayPal, Venmo e Cash App como apps de pagamento não bancários.", "O dinheiro parado neles pode não estar em um banco segurado."]},
+  {"type": "alert", "tag": "O RISCO", "title": "Se o app quebrar, o seguro pode não valer", "body": ["Segundo o CFPB, o seguro de depósito não se aplica quando uma empresa de pagamento não bancária falha."]},
+  {"type": "tip", "n": 1, "title": "Entenda o pass-through", "body": ["Alguns apps dizem ter seguro repassado, por parceria com um banco.", "Exige regras do FDIC e cobre a falha do banco, não a do app."]},
+  {"type": "tip", "n": 2, "title": "Leia o contrato do app", "body": ["Procure onde o saldo fica guardado.", "O CFPB avisa que o texto pode ser confuso ou até omisso."]},
+  {"type": "tip", "n": 3, "title": "Banco segurado tem limite claro", "body": ["O FDIC cobre até US$ 250 mil por depositante, por banco e por categoria.", "O CFPB sugere considerar mover o saldo do app para o banco."]},
+  {"type": "list", "title": "Salve o checklist", "items": ["Veja quanto dinheiro está nos apps", "Leia onde o app guarda o saldo", "Confirme o banco no BankFind do FDIC", "Considere mover o saldo para o banco", "Crie um lembrete mensal para revisar"]},
+  {"type": "cta", "l1": "Quer organizar suas finanças?", "hl": "Fale conosco", "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.", "kw": "CONSULTORIA", "disc": "Fontes: CFPB (consumidor, jun/2023) e FDIC (Deposit Insurance at a Glance). Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
