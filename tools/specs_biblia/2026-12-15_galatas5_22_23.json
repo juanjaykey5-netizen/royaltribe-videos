@@ -1,0 +1,115 @@
+{
+ "estilo": "cinetico",
+ "theme": "aljava",
+ "font": "poppins",
+ "durs": [
+  4.6,
+  12.04,
+  7.89,
+  5.96,
+  6.03,
+  7.95
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 112,
+   "lines": [
+    "Fruto,",
+    "no singular",
+    "e não frutos"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "Gálatas 5:22",
+   "img": "imagens/biblia/V10-1.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 84,
+   "lines": [
+    "amor, gozo, paz,",
+    "longanimidade,",
+    "benignidade,",
+    "bondade, fé,",
+    "mansidão,",
+    "temperança"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "Gálatas 5:22 (ARC)",
+   "img": "imagens/biblia/V10-1.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 100,
+   "lines": [
+    "Obras da carne:",
+    "plural",
+    "Fruto:",
+    "singular"
+   ],
+   "hl": [
+    3
+   ],
+   "sub": "Gálatas 5:19 e 5:22",
+   "img": "imagens/biblia/V10-2.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 104,
+   "lines": [
+    "O Espírito",
+    "forma",
+    "o caráter"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "como a árvore dá fruto",
+   "img": "imagens/biblia/V10-2.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "size": 112,
+   "lines": [
+    "Escolha hoje:",
+    "paz ou",
+    "mansidão"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "peça a Deus em oração",
+   "img": "imagens/biblia/V10-3.jpg"
+  },
+  {
+   "type": "kin",
+   "lines": [
+    "Estude a Bíblia",
+    "com o",
+    "Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "size": 96,
+   "logo": true,
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local"
+   ],
+   "img": "imagens/biblia/V10-3.jpg"
+  }
+ ]
+}
