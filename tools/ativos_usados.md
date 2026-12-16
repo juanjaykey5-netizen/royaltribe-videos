@@ -55,3 +55,6 @@
 2026-12-14 | fin_113.jpg | pagamento mínimo (mito)
 2026-12-14 | fin_196.jpg | pagamento mínimo (mito)
 2026-12-14 | fin_183.jpg | pagamento mínimo (mito)
+2026-12-15 | V10-1.png | Galatas 5:22-23 fruto (cinetico)
+2026-12-15 | V10-2.png | Galatas 5:22-23 fruto (cinetico)
+2026-12-15 | V10-3.png | Galatas 5:22-23 fruto (cinetico)
