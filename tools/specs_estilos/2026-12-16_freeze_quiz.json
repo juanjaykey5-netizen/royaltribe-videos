@@ -1,0 +1,9 @@
+{"estilo":"quiz","theme":"ameixa","font":"anton","durs":[6.03,4.52,5.15,5.88,6.92,4.61],
+"scenes":[
+{"type":"quizq","label":"QUIZ DE FINANÇAS","img":"imagens/2026-12-16_freeze_quiz_fin114.jpg","tint":0.7,"q":"Quanto custa congelar seu crédito?","opts":["US$ 30","US$ 10 por mês","Zero: é grátis"]},
+{"type":"quizans","img":"imagens/2026-12-16_freeze_resposta_fin115.jpg","tint":0.72,"q":"Quanto custa congelar seu crédito?","opts":["US$ 30","US$ 10 por mês","Zero: é grátis"],"correct":2,"text":"Não afeta o seu score","ref":"Fonte: FTC"},
+{"type":"kin","img":"imagens/2026-12-16_freeze_agencias_fin178.jpg","tint":0.72,"lines":["PEÇA NAS 3","Equifax","Experian","TransUnion"],"hl":[0],"size":128,"sub":"uma por uma: online, telefone ou carta"},
+{"type":"kin","img":"imagens/2026-12-16_freeze_descongele_fin177.jpg","tint":0.7,"lines":["VAI PEDIR","EMPRÉSTIMO?","descongele","antes"],"hl":[2],"size":128,"sub":"online ou telefone: até 1 hora"},
+{"type":"kin","img":"imagens/2026-12-16_freeze_contas_fin112.jpg","tint":0.72,"lines":["ATENÇÃO","barra contas","NOVAS"],"hl":[0],"size":128,"sub":"as atuais seguem abertas: confira faturas"},
+{"type":"kin","img":"imagens/2026-12-16_freeze_cta_fin110.jpg","tint":0.7,"lines":["SALVE E MANDE","para quem está","construindo","crédito nos EUA"],"hl":[0],"size":112,"logo":true,"disc":["Conteúdo educacional, não é aconselhamento financeiro."]}
+]}

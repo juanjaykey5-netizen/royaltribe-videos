@@ -41,3 +41,4 @@
 2026-12-14 | car | carrossel-foto | mito x texto + versiculo | Pai Nosso: o que vem antes do pao, Mateus 6:9-13 (C10) | grafite | crimson | - | -
 2026-12-15 | car | carrossel-padrao | alerta + 3 passos + checklist | saldo em apps de pagamento x FDIC (CFPB/FDIC) | oceano | merriweather | - | -
 2026-12-15 | bib | cinetico | curiosidade (singular x plural) | Galatas 5:22-23 (fruto do Espirito no singular) | aljava | poppins | Diego | drive
+2026-12-16 | fin | quiz | quiz + passo + alerta | congelamento de crédito grátis nos EUA (FTC/USAGov) | ameixa | anton | Roberta | pulse
