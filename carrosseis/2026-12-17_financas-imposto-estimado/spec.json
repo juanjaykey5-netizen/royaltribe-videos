@@ -1,0 +1,78 @@
+{
+ "theme": "ameixa",
+ "font": "dmsans",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "IMPOSTOS NOS EUA",
+   "l1": "Recebe por 1099?",
+   "hl": "Anote: 15/01/2027",
+   "sub": "Prazo do imposto estimado. Arraste"
+  },
+  {
+   "type": "alert",
+   "tag": "A REGRA",
+   "title": "Sem desconto na fonte, atenção",
+   "body": [
+    "No 1099, em geral ninguém retém o imposto por você.",
+    "Regra geral: vale se você espera dever US$ 1.000 ou mais, já descontados retenção e créditos."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "A 4ª parcela de 2026",
+   "body": [
+    "Vence em 15 de janeiro de 2027.",
+    "No calendário do IRS, cobre a renda de 1º de setembro a 31 de dezembro."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Existe uma exceção",
+   "body": [
+    "Entregue a declaração de 2026 até 1º de fevereiro de 2027.",
+    "Pague todo o saldo junto e dispense essa parcela."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Quanto pagar no ano",
+   "body": [
+    "Para evitar multa, em geral, pague no ano o menor: 90% de 2026 ou 100% de 2025.",
+    "Renda ajustada de 2025 acima de US$ 150 mil: 110% no lugar de 100%."
+   ]
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Como pagar ao IRS",
+   "body": [
+    "IRS Direct Pay: direto da conta, sem taxa.",
+    "Cartão de débito ou crédito cobra taxa."
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Salve o checklist",
+   "items": [
+    "Some sua renda de 2026 sem retenção",
+    "Separe a declaração de 2025",
+    "Estime com o Form 1040-ES",
+    "Pague até 15/01 e guarde o comprovante",
+    "Tem W-2? Ajuste o W-4 para 2027"
+   ]
+  },
+  {
+   "type": "cta",
+   "l1": "Quer organizar suas finanças?",
+   "hl": "Fale conosco",
+   "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.",
+   "kw": "CONSULTORIA",
+   "disc": "Fontes: IRS (Form 1040-ES 2026 e FAQ Estimated Tax). Regras gerais, há exceções. Conteúdo educacional, não é aconselhamento tributário, financeiro ou jurídico."
+  }
+ ]
+}
