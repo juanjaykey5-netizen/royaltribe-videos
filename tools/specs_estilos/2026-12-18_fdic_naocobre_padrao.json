@@ -1,0 +1,30 @@
+{
+ "theme": "esmeralda",
+ "font": "dmsans",
+ "estilo": "padrao",
+ "durs": [7.81, 7.71, 7.55, 9.33, 4.84],
+ "scenes": [
+  {"type": "stat", "img": "imagens/2026-12-18_fdic2_stat_fin122.jpg", "tint": 0.68, "blur": 6,
+   "title": "Limite do FDIC", "big": "$250.000", "unit": "por banco",
+   "line": "por pessoa e por tipo de conta",
+   "chips": ["Cheque", "Poupança"], "foot": "Fonte: FDIC", "bright": true},
+  {"type": "calc", "img": "imagens/2026-12-18_fdic2_calc_fin116.jpg", "tint": 0.7, "blur": 6,
+   "title": "Exemplo",
+   "rows": [["Conta individual", "$300.000"], ["Limite segurado", "$250.000"]],
+   "result": ["Acima do limite", "$50.000"],
+   "foot": "Exemplo ilustrativo, um só banco.", "labsize": 50, "footsize": 44},
+  {"type": "cards", "img": "imagens/2026-12-18_fdic2_cards_fin119.jpg", "tint": 0.7, "blur": 6,
+   "t1": "O que o FDIC", "t2": "não cobre",
+   "cards": [["1", "Ações e fundos", "Títulos e criptomoedas", "não são depósitos."],
+             ["2", "Anuidades", "e seguro de vida", "ficam de fora."],
+             ["3", "Cofre do banco", "O conteúdo guardado", "não é segurado."]],
+   "note": "Fonte: FDIC", "tisize": 60, "lsize": 46, "notesize": 42},
+  {"type": "rule", "img": "imagens/2026-12-18_fdic2_rule_fin120.jpg", "tint": 0.7, "blur": 6,
+   "a": "Vendido no banco", "b": "não quer dizer", "c": "segurado.",
+   "w1": "Pergunte: é depósito", "w2": "ou investimento?",
+   "label": "ANTES DE COMPRAR", "w1size": 52, "w2size": 52},
+  {"type": "cta", "img": "imagens/2026-12-18_fdic2_cta_fin118.jpg", "tint": 0.7, "blur": 6,
+   "a": "Salve e mande", "b": "para quem está organizando", "c": "as finanças nos EUA",
+   "disc": ["Conteúdo educacional. Não é aconselhamento financeiro.", "Regras podem mudar. Confirme em fdic.gov.", "Fonte: FDIC"], "discsize": 36}
+ ]
+}
