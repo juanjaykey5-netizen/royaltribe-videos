@@ -1,0 +1,14 @@
+{
+ "theme": "grafite",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"RELATÓRIO DE CRÉDITO","l1":"Erro no seu relatório?","hl":"Conteste de graça","sub":"Arraste e veja o passo a passo"},
+  {"type":"alert","tag":"VEJA PRIMEIRO","title":"Confira o relatório toda semana","body":["Equifax, Experian e TransUnion liberam 1 relatório por semana, de graça.","Peça só em AnnualCreditReport.com. Outros sites podem cobrar ou ser golpe."]},
+  {"type":"tip","n":1,"title":"Procure o que não é seu","body":["Dívida que você não reconhece, conta que não abriu, dados pessoais errados.","Circule cada erro no relatório."]},
+  {"type":"tip","n":2,"title":"Conteste em cada bureau com erro","body":["Explique por escrito o que está errado e anexe cópias, nunca os originais.","Guarde tudo. Por correio, use correspondência registrada."]},
+  {"type":"tip","n":3,"title":"Avise também quem informou","body":["Conteste também com a empresa que enviou o dado errado.","Bureau e empresa devem corrigir dado errado, sem cobrar."]},
+  {"type":"tip","n":4,"title":"O bureau tem 30 dias","body":["Em qualquer canal, o bureau tem 30 dias para investigar.","Você recebe o resultado por escrito. Se mudar, vem cópia grátis do relatório."]},
+  {"type":"list","title":"Salve o checklist","items":["Peça o relatório em AnnualCreditReport.com","Circule cada erro","Escreva o que está errado e por quê","Anexe cópias e guarde comprovantes","Confira o relatório depois da resposta"]},
+  {"type":"cta","l1":"Quer organizar suas finanças?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: FTC (consumer.ftc.gov: disputing errors; free weekly credit reports). Regras gerais. Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
