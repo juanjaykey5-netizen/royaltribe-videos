@@ -45,3 +45,4 @@
 2026-12-17 | car | padrao | carrossel-padrao | regra + prazo + checklist | imposto estimado 1099: 4a parcela em 15/01/2027 (IRS) | ameixa | dmsans | - | -
 2026-12-18 | fin | padrao | alerta + exemplo de calculo + lista + pergunta | FDIC: o que o selo nao cobre (investimentos, cofre; exemplo 300 mil) | esmeralda | dmsans | Keren | warm
 2026-12-19 | car | padrao | alerta + 4 passos + checklist | erros no relatorio de credito: contestar (FTC) | grafite | oswald | - | -
+2026-12-20 | fin | mito | mito x fato + calculo + checklist | fechar cartao antigo e score (myFICO/Experian) | por-do-sol | nunito | Will-PT | calm
