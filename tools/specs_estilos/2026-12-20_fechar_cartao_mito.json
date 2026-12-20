@@ -1,0 +1,24 @@
+{
+ "estilo": "mito",
+ "theme": "por-do-sol",
+ "font": "nunito",
+ "durs": [9.33, 10.92, 8.83, 7.97, 4.45],
+ "scenes": [
+  {"type": "mito", "img": "imagens/2026-12-20_fechar_cartao_m1_fin123.jpg", "tint": 0.7,
+   "myth": "Fechar o cartão velho apaga o histórico", "text": "Conta fechada e em dia fica até 10 anos no relatório",
+   "ref": "Fonte: Experian", "tfact": 4.0, "tlabel": "O QUE É VERDADE"},
+  {"type": "kin", "img": "imagens/2026-12-20_fechar_cartao_calc_fin134.jpg", "tint": 0.7,
+   "lines": ["limite US$ 15.000", "saldo US$ 4.500", "uso: 30%", "fecha cartão de US$ 5.000", "uso: 45%"],
+   "hl": [4], "size": 72, "sub": "exemplo ilustrativo, sem saldo no cartão fechado"},
+  {"type": "mito", "img": "imagens/2026-12-20_fechar_cartao_m2_fin132.jpg", "tint": 0.7,
+   "myth": "Fechar cartão nunca pesa na nota", "text": "Pode subir a utilização e baixar o score",
+   "ref": "Fonte: myFICO", "tfact": 3.5, "tlabel": "O QUE É VERDADE"},
+  {"type": "kin", "img": "imagens/2026-12-20_fechar_cartao_check_fin135.jpg", "tint": 0.7,
+   "lines": ["ANTES DE FECHAR", "veja o limite total", "a idade da conta", "e a tarifa anual"],
+   "hl": [0], "size": 76, "sub": "tarifa anual é um custo a pesar"},
+  {"type": "kin", "img": "imagens/2026-12-20_fechar_cartao_cta_fin127.jpg", "tint": 0.7,
+   "lines": ["SALVE E MANDE", "para quem organiza", "as finanças nos EUA"],
+   "hl": [0], "size": 80, "logo": true,
+   "disc": ["Conteúdo educacional, não é aconselhamento financeiro."]}
+ ]
+}
