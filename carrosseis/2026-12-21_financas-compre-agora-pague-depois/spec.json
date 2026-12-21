@@ -1,0 +1,14 @@
+{
+ "theme": "oceano",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"COMPRA PARCELADA","l1":"Parcelou em 4x no checkout?","hl":"Um atraso pode custar caro","sub":"Arraste antes da próxima compra"},
+  {"type":"alert","tag":"ATENÇÃO","title":"\"Sem juros\" não é sem custo","body":["Muitos planos não cobram juros, mas a maioria cobra multa por atraso.","Pode haver taxa por parcela ou por mudar a data.","Leia o contrato antes de aceitar."]},
+  {"type":"alert","tag":"CUIDADO","title":"Débito automático pode gerar outra tarifa","body":["Sem saldo, seu banco pode cobrar overdraft ou NSF.","No cartão de crédito, confira se não estoura o limite."]},
+  {"type":"tip","n":1,"title":"Devolução pode ser mais difícil","body":["Segundo a FTC, esses planos costumam oferecer menos proteção em disputas.","Antes de comprar, veja as regras de reembolso da loja e do plano."]},
+  {"type":"tip","n":2,"title":"Atraso pode pesar no crédito","body":["Pagamentos atrasados podem afetar seu histórico e seu score.","Sem pagar, a conta pode ir para uma agência de cobrança."]},
+  {"type":"tip","n":3,"title":"Some todas as parcelas","body":["Anote valor e data de cada plano aberto.","Só parcele se todas couberem no orçamento."]},
+  {"type":"list","title":"Antes de clicar em parcelar","items":["Qual é a multa por atraso?","Há outras taxas?","Terei saldo em cada data?","Como funciona o reembolso?","Quantos planos já tenho abertos?"]},
+  {"type":"cta","l1":"Quer organizar seu orçamento?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: CFPB (consumerfinance.gov, BNPL) e FTC (consumer.ftc.gov, Buy Now, Pay Later). Regras variam por empresa. Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}

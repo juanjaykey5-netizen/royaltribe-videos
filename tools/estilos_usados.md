@@ -48,3 +48,4 @@
 2026-12-20 | fin | mito | mito x fato + calculo + checklist | fechar cartao antigo e score (myFICO/Experian) | por-do-sol | nunito | Will-PT | calm
 2026-12-20 | car | carrossel-foto | mito x texto + versiculo | 5 salmos de gratidao: tambem nos dias dificeis; refrao do Salmo 136 (C13) | menta | fira | - | -
 2026-12-21 | bib | cinetico | versiculo + reflexao | Eclesiastes 3:1 (tempo para todo o proposito) | royal | montserrat | Diego | dream
+2026-12-21 | car | padrao | alerta + 3 passos + checklist | compre agora pague depois: multa, overdraft, disputas e credito (CFPB/FTC) | oceano | merriweather | - | -
