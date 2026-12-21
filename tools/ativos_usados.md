@@ -77,3 +77,8 @@
 2026-12-20 | fin_132.jpg | fechar cartao antigo (mito)
 2026-12-20 | fin_135.jpg | fechar cartao antigo (mito)
 2026-12-20 | fin_127.jpg | fechar cartao antigo (mito)
+2026-12-21 | gancho_biblico_lamparina_livro.mp4 | Eclesiastes 3:1 (cinetico)
+2026-12-21 | V13-1.png | Eclesiastes 3:1 (cinetico)
+2026-12-21 | V13-2.png | Eclesiastes 3:1 (cinetico)
+2026-12-21 | V13-3.png | Eclesiastes 3:1 (cinetico)
+2026-12-21 | bib_06.jpg | Eclesiastes 3:1 (cinetico)

@@ -1,0 +1,10 @@
+{"estilo":"cinetico","theme":"royal","font":"montserrat",
+"durs":[7.89,6.53,6.69,6.61,7.01],
+"brand":{"logo":"brand/aljava_transparente.png","name":""},
+"scenes":[
+{"type":"kin","tint":0.45,"size":100,"lines":["Tudo tem o","seu tempo","determinado"],"hl":[1],"sub":"Eclesiastes 3:1 (ARC)","img":"imagens/biblia/V13-2.jpg"},
+{"type":"kin","tint":0.45,"size":100,"lines":["Nascer","e morrer","Plantar","e arrancar","Chorar e rir"],"hl":[0,2,4],"sub":"Eclesiastes 3:2-4","img":"imagens/biblia/V13-1.jpg"},
+{"type":"kin","tint":0.5,"size":100,"lines":["Nem tudo","na nossa","hora"],"hl":[2],"sub":"ver Eclesiastes 3:11","img":"imagens/biblia/V13-3.jpg"},
+{"type":"kin","tint":0.5,"size":100,"lines":["Viva bem","a estação","de hoje"],"hl":[1],"sub":"ore, espere e faça sua parte","img":"imagens/biblia/bib_06.jpg"},
+{"type":"kin","size":96,"lines":["Estude a Bíblia","com o","Aljava GC"],"hl":[2],"logo":true,"disc":["Reflexão cristã, não substitui sua igreja local"]}
+]}
