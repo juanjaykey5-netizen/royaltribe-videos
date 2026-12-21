@@ -1,0 +1,87 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "menta",
+ "font": "fira",
+ "foto_tint": 0.5,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "seam_art": [
+  "ovelha",
+  "sol",
+  "pomba",
+  "coracao"
+ ],
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "Gratidão é só para quando tudo vai bem?",
+   "sub": "5 salmos de gratidão, e um deles repete uma frase em todos os versículos.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "Agradecer é coisa de dia bom, quando tudo dá certo.",
+   "b_label": "O QUE O TEXTO MOSTRA",
+   "b_text": "Os salmos também lembram a angústia e a humilhação, e louvam a bondade de Deus."
+  },
+  {
+   "type": "verso",
+   "label": "SALMOS 103:2",
+   "text": "Bendize, ó minha alma, ao Senhor, e não te esqueças de nenhum de seus benefícios.",
+   "ref": "Salmos 103:2",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "5 salmos para salvar",
+   "body": "Salmo 92: bom é louvar ao Senhor. Salmo 100: celebrai com júbilo. Salmo 103: não esqueça os benefícios. Salmo 107: da angústia ao louvor. Salmo 136: a benignidade é para sempre.",
+   "source": "Salmos 92, 100, 103, 107 e 136 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "26 versículos, 1 refrão",
+   "body": "No Salmo 136, todos os 26 versículos terminam do mesmo jeito: \"porque a sua benignidade é para sempre\". Até o que lembra a humilhação (v. 23).",
+   "source": "Salmos 136:1-26 (ARC)",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "Lembrar faz parte",
+   "body": "O Salmo 107 chama ao louvor quem clamou na angústia e foi livrado. Que tal um salmo por dia, anotando um motivo de gratidão? (aplicação nossa)",
+   "source": "Salmos 107:6-8 (ARC)",
+   "art": "coracao"
+  },
+  {
+   "type": "convite",
+   "title": "Quer ler os Salmos com a gente?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Contexto que ajuda a entender cada salmo",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve para ler esta semana",
+   "sub": "Envie para alguém que precisa lembrar de um motivo para agradecer. Siga o Aljava GC.",
+   "aviso": "Reflexão cristã e educativa. Texto bíblico: Almeida Revista e Corrigida. Não substitui a sua igreja local.",
+   "art": "estrela"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C13-1.jpg",
+  "imagens/biblia/C13-2.jpg",
+  "imagens/biblia/C13-3.jpg"
+ ]
+}

@@ -46,3 +46,4 @@
 2026-12-18 | fin | padrao | alerta + exemplo de calculo + lista + pergunta | FDIC: o que o selo nao cobre (investimentos, cofre; exemplo 300 mil) | esmeralda | dmsans | Keren | warm
 2026-12-19 | car | padrao | alerta + 4 passos + checklist | erros no relatorio de credito: contestar (FTC) | grafite | oswald | - | -
 2026-12-20 | fin | mito | mito x fato + calculo + checklist | fechar cartao antigo e score (myFICO/Experian) | por-do-sol | nunito | Will-PT | calm
+2026-12-20 | car | carrossel-foto | mito x texto + versiculo | 5 salmos de gratidao: tambem nos dias dificeis; refrao do Salmo 136 (C13) | menta | fira | - | -
