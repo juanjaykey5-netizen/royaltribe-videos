@@ -1,0 +1,87 @@
+{
+ "estilo": "carrossel-foto",
+ "theme": "rosa-fofo",
+ "font": "crimson",
+ "foto_tint": 0.5,
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "handle": "@aljava.gc.ofc"
+ },
+ "seam_art": [
+  "sol",
+  "pomba",
+  "nuvem",
+  "coracao"
+ ],
+ "slides": [
+  {
+   "type": "capa",
+   "chip": "ALERTA BÍBLICO",
+   "title": "De onde vem o seu socorro?",
+   "sub": "O Salmo 121 faz a pergunta no versículo 1 e responde no 2.",
+   "art": "sol"
+  },
+  {
+   "type": "versus",
+   "label": "MITO x TEXTO",
+   "a_label": "O QUE MUITOS PENSAM",
+   "a_text": "O salmo diz que o socorro vem dos montes, da natureza ou de um lugar especial.",
+   "b_label": "O QUE O TEXTO DIZ",
+   "b_text": "O versículo 1 pergunta. O versículo 2 responde: o socorro vem do Senhor, que fez o céu e a terra."
+  },
+  {
+   "type": "verso",
+   "label": "SALMOS 121:1-2",
+   "text": "Elevo os olhos para os montes: de onde me virá o socorro? O meu socorro vem do SENHOR, que fez o céu e a terra.",
+   "ref": "Salmos 121:1-2",
+   "foot": "Almeida Revista e Corrigida",
+   "art": "biblia"
+  },
+  {
+   "type": "texto",
+   "label": "PRESTE ATENÇÃO",
+   "alert": true,
+   "title": "Uma pergunta e uma resposta",
+   "body": "O versículo 1 termina com uma pergunta. O versículo 2 responde logo em seguida. Quem lê só o primeiro verso pode entender o contrário do que o salmo diz.",
+   "source": "Salmos 121:1-2 (ARC)",
+   "art": "nuvem"
+  },
+  {
+   "type": "texto",
+   "label": "CONTEXTO",
+   "title": "Um cântico dos degraus",
+   "body": "O Salmo 121 abre com o título \"Cântico dos degraus\". Muitos estudiosos ligam esse grupo de salmos às subidas a Jerusalém (inferência: há debate entre os estudiosos).",
+   "source": "Salmos 121:1 (ARC)"
+  },
+  {
+   "type": "texto",
+   "label": "POR QUE ISSO IMPORTA",
+   "title": "O foco é quem guarda",
+   "body": "Nos versículos 7 e 8, \"guardará\" aparece três vezes: \"O SENHOR guardará a tua entrada e a tua saída, desde agora e para sempre\" (v. 8). Olhar para quem guarda muda o jeito de ler. (aplicação nossa)",
+   "source": "Salmos 121:7-8 (ARC)",
+   "art": "coracao"
+  },
+  {
+   "type": "convite",
+   "title": "Quer ler os Salmos com a gente?",
+   "bullets": [
+    "Estudos simples, direto no texto bíblico",
+    "Contexto que ajuda a entender cada salmo",
+    "Um grupo acolhedor para tirar dúvidas"
+   ],
+   "button": "Chame no direct: ESTUDAR"
+  },
+  {
+   "type": "cta",
+   "title": "Salve para reler hoje",
+   "sub": "Envie para alguém que precisa lembrar de quem vem o socorro. Siga o Aljava GC.",
+   "aviso": "Reflexão cristã e educativa. Texto bíblico: Almeida Revista e Corrigida. Não substitui a sua igreja local.",
+   "art": "estrela"
+  }
+ ],
+ "imagens": [
+  "imagens/biblia/C14-1.jpg",
+  "imagens/biblia/C14-2.jpg",
+  "imagens/biblia/C14-3.jpg"
+ ]
+}

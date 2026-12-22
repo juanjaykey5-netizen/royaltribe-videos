@@ -50,3 +50,4 @@
 2026-12-21 | bib | cinetico | versiculo + reflexao | Eclesiastes 3:1 (tempo para todo o proposito) | royal | montserrat | Diego | dream
 2026-12-21 | car | padrao | alerta + 3 passos + checklist | compre agora pague depois: multa, overdraft, disputas e credito (CFPB/FTC) | oceano | merriweather | - | -
 2026-12-22 | fin | quiz | quiz + 2 fatos + alerta + CTA | atraso na fatura: 30 dias para o relatorio de credito (Experian/myFICO) | lavanda | archivo | Roberta | jazz
+2026-12-22 | car | carrossel-foto | mito x texto + versiculo | Salmo 121: pergunta no v1, resposta no v2; guardara (C14) | rosa-fofo | crimson | - | -
