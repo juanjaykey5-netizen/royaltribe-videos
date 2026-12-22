@@ -1,0 +1,8 @@
+{"estilo":"quiz","theme":"lavanda","font":"archivo","durs":[7.63,7.0,8.28,7.39,5.0],
+"scenes":[
+{"type":"quizq","label":"QUIZ DE FINANÇAS","img":"imagens/2026-12-22_atraso_quiz_fin149.jpg","tint":0.7,"q":"Quando o atraso é reportado?","opts":["5 dias","30 dias","90 dias"]},
+{"type":"quizans","img":"imagens/2026-12-22_atraso_resposta_fin143.jpg","tint":0.72,"q":"Quando o atraso é reportado?","opts":["5 dias","30 dias","90 dias"],"correct":1,"text":"Em geral, a partir de 30 dias","ref":"Fonte: Experian"},
+{"type":"kin","img":"imagens/2026-12-22_atraso_relatorio_fin142.jpg","tint":0.72,"lines":["FICA ATÉ","7 ANOS","no relatório"],"hl":[1],"size":128,"sub":"pagamento em dia pesa 35% do score FICO (myFICO)"},
+{"type":"kin","img":"imagens/2026-12-22_atraso_pague_fin146.jpg","tint":0.7,"lines":["ATRASOU?","pague antes","dos 30 dias"],"hl":[0],"size":128,"sub":"fale com o banco: multa e juros podem existir"},
+{"type":"kin","img":"imagens/2026-12-22_atraso_cta_fin138.jpg","tint":0.7,"lines":["SALVE E MANDE","para quem está","construindo","crédito nos EUA"],"hl":[0],"size":112,"logo":true,"disc":["Conteúdo educacional, não é aconselhamento financeiro."]}
+]}
