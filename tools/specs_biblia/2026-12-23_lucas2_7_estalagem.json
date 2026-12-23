@@ -1,0 +1,108 @@
+{
+ "theme": "aljava",
+ "font": "poppins",
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "durs": [
+  5.96,
+  11.0,
+  7.31,
+  7.81,
+  4.6,
+  6.28
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "l1": "Natal: a palavra",
+   "l2": "“estalagem”",
+   "big": "SABIA?",
+   "ring": "Lc 2:7",
+   "ringlabel": "Natal",
+   "sub1": "Uma curiosidade",
+   "sub2": "sobre o texto"
+  },
+  {
+   "type": "verse",
+   "title": "Palavra para hoje",
+   "lines": [
+    "E deu à luz o seu filho",
+    "primogênito, e envolveu-o",
+    "em panos, e deitou-o numa",
+    "manjedoura, porque não",
+    "havia lugar para eles",
+    "na estalagem."
+   ],
+   "ref": "Lucas 2:7",
+   "foot": "Almeida Revista e Corrigida (ARC)",
+   "art": "estrela",
+   "arty": 1420,
+   "artsize": 400
+  },
+  {
+   "type": "stat",
+   "title": "Em grego",
+   "big": "Lc 22:11",
+   "unit": "aposento",
+   "line": "é a mesma palavra de “estalagem”",
+   "chips": [
+    "Lc 2:7",
+    "Lc 22:11",
+    "katályma",
+    "Grego"
+   ],
+   "foot": "Fonte: Bible Hub (Strong e Thayer)"
+  },
+  {
+   "type": "cards",
+   "t1": "Duas palavras",
+   "t2": "diferentes",
+   "cards": [
+    [
+     "1",
+     "Katályma",
+     "Sala de hóspedes",
+     "Lc 2:7 e Lc 22:11"
+    ],
+    [
+     "2",
+     "Pandocheion",
+     "Hospedaria pública",
+     "Lc 10:34"
+    ],
+    [
+     "3",
+     "Interpretação",
+     "Pode ter sido um cômodo",
+     "da casa, sem espaço"
+    ]
+   ],
+   "note": "Inferência: o texto não detalha."
+  },
+  {
+   "type": "rule",
+   "a": "O Filho de Deus",
+   "b": "nasceu em",
+   "c": "humildade.",
+   "w1": "Reflexão cristã, não substitui",
+   "w2": "sua igreja local.",
+   "art": "coracao",
+   "arty": 1490,
+   "artsize": 230,
+   "label": "O QUE FICA"
+  },
+  {
+   "type": "cta",
+   "a": "Estude a Bíblia",
+   "b": "com o Aljava GC",
+   "c": "salve e envie",
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local.",
+    "Texto bíblico: Almeida Revista e Corrigida.",
+    "Aljava GC"
+   ]
+  }
+ ]
+}
