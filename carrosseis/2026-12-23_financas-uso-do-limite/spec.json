@@ -1,0 +1,14 @@
+{
+ "theme": "por-do-sol",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"SCORE E CARTÃO","l1":"Pagou a fatura toda e o score caiu?","hl":"O motivo pode ser o saldo da fatura","sub":"Arraste e entenda"},
+  {"type":"alert","tag":"ATENÇÃO","title":"O score costuma ver o saldo da fatura","body":["Em geral, o saldo no relatório é o da última fatura fechada.","Mesmo pagando tudo depois, o relatório pode mostrar saldo."]},
+  {"type":"alert","tag":"VOCÊ SABIA?","title":"Pagar em dia não é a única coisa","body":["Segundo a myFICO, o quanto você deve pesa 30% do score.","O uso do limite do cartão faz parte desse grupo."]},
+  {"type":"tip","n":1,"title":"Uso do limite = saldo ÷ limite","body":["Exemplo da Experian: US$ 1.000 usados num limite de US$ 5.000 dá 20%.","Quanto menor o uso, melhor para o score."]},
+  {"type":"tip","n":2,"title":"Pague antes de a fatura fechar","body":["O saldo é definido no fim do ciclo de cobrança.","Pagar antes do fechamento pode baixar o saldo informado."]},
+  {"type":"tip","n":3,"title":"Descubra sua data de fechamento","body":["Ela aparece na fatura e no app do emissor.","As datas de relatório variam de uma empresa para outra."]},
+  {"type":"list","title":"Checklist do seu cartão","items":["Qual é o meu limite?","Quanto uso por mês?","Quando a fatura fecha?","Posso pagar antes disso?","Estou pagando tudo em dia?"]},
+  {"type":"cta","l1":"Quer organizar seu crédito?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: myFICO (Amounts Owed) e Experian (credit card balance vs. utilization). Resultados variam. Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
