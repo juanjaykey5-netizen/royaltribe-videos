@@ -1,0 +1,89 @@
+{
+ "estilo": "mito",
+ "theme": "ameixa",
+ "font": "anton",
+ "durs": [
+  10.53,
+  7.71,
+  5.64,
+  8.75,
+  4.84
+ ],
+ "scenes": [
+  {
+   "type": "mito",
+   "img": "imagens/2026-12-24_credito_zero_m1_fin153.jpg",
+   "tint": 0.7,
+   "myth": "Sem histórico, não dá para começar",
+   "text": "Dá: existem 3 caminhos para começar",
+   "ref": "Fonte: CFPB e myFICO",
+   "tfact": 3.6,
+   "tlabel": "O QUE É VERDADE"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-24_credito_zero_k1_fin157.jpg",
+   "tint": 0.7,
+   "lines": [
+    "CARTÃO COM DEPÓSITO",
+    "o depósito vira o limite",
+    "pergunte se o banco",
+    "reporta às agências"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 76,
+   "sub": "Fonte: CFPB"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-24_credito_zero_k2_fin155.jpg",
+   "tint": 0.7,
+   "lines": [
+    "PRIMEIRO SCORE",
+    "1 conta reportada",
+    "por 6 meses ou mais"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 84,
+   "sub": "Fonte: myFICO"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-24_credito_zero_k3_fin152.jpg",
+   "tint": 0.7,
+   "lines": [
+    "CUSTOS E RISCOS",
+    "sem pagar, o banco",
+    "pode ficar com o depósito",
+    "e os juros podem ser altos"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 72,
+   "sub": "Fonte: myFICO"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-24_credito_zero_k4_fin156.jpg",
+   "tint": 0.7,
+   "lines": [
+    "SALVE E MANDE",
+    "para quem começa o",
+    "crédito nos EUA"
+   ],
+   "hl": [
+    0
+   ],
+   "size": 84,
+   "logo": true,
+   "disc": [
+    "Conteúdo educacional, não é aconselhamento financeiro."
+   ]
+  }
+ ]
+}
