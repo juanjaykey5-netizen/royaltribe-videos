@@ -52,3 +52,4 @@
 2026-12-22 | fin | quiz | quiz + 2 fatos + alerta + CTA | atraso na fatura: 30 dias para o relatorio de credito (Experian/myFICO) | lavanda | archivo | Roberta | jazz
 2026-12-22 | car | carrossel-foto | mito x texto + versiculo | Salmo 121: pergunta no v1, resposta no v2; guardara (C14) | rosa-fofo | crimson | - | -
 2026-12-23 | bib | padrao | curiosidade (palavra grega) | Lucas 2:7 estalagem x aposento (katalyma, Lc 22:11) | aljava | poppins | Keren | lofi
+2026-12-24 | fin | mito | mito x fato + 3 passos + custos/riscos + CTA | credito sem historico nos EUA: nao e score ruim; como comecar (CFPB/myFICO) | ameixa | anton | Will-PT | groove
