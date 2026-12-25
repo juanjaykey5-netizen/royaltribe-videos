@@ -1,0 +1,14 @@
+{
+ "theme": "royal",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"RESERVA E ORÇAMENTO","l1":"Chegou uma conta de US$ 400. Você paga?","hl":"1 em cada 3 adultos nos EUA não cobriria só com dinheiro","sub":"Arraste e monte seu plano"},
+  {"type":"alert","tag":"DADO OFICIAL","title":"Imprevisto é regra, não exceção","body":["Segundo o Federal Reserve, 59% dos adultos tiveram um gasto grande e inesperado em 12 meses.","O mais comum: conserto ou troca de carro (30%)."]},
+  {"type":"alert","tag":"ATENÇÃO","title":"Só 63% cobrem US$ 400 sem se apertar","body":["Com dinheiro, poupança ou cartão pago na fatura seguinte.","12% disseram que não conseguiriam pagar na hora."]},
+  {"type":"tip","n":1,"title":"Veja para onde o dinheiro vai","body":["O CFPB sugere anotar os gastos por duas semanas ou um mês.","Pergunte: qual gasto me surpreendeu?"]},
+  {"type":"tip","n":2,"title":"Separe obrigação de desejo","body":["Obrigações: aluguel, contas da casa, saúde, filhos.","Revise assinaturas que você nem usa."]},
+  {"type":"tip","n":3,"title":"Alinhe vencimentos e salário","body":["Anote cada conta e a data de vencimento.","Falta de dinheiro no fim do mês às vezes é só desencontro de datas."]},
+  {"type":"list","title":"Seu plano de hoje","items":["Anotar a renda do mês","Anotar gastos por 2 semanas","Listar contas e datas","Cortar uma assinatura sem uso","Separar uma quantia pequena para imprevistos"]},
+  {"type":"cta","l1":"Quer organizar seu orçamento?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: Federal Reserve (Economic Well-Being of U.S. Households in 2025) e CFPB (orçamento e controle de gastos). Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
