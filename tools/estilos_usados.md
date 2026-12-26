@@ -53,3 +53,4 @@
 2026-12-22 | car | carrossel-foto | mito x texto + versiculo | Salmo 121: pergunta no v1, resposta no v2; guardara (C14) | rosa-fofo | crimson | - | -
 2026-12-23 | bib | padrao | curiosidade (palavra grega) | Lucas 2:7 estalagem x aposento (katalyma, Lc 22:11) | aljava | poppins | Keren | lofi
 2026-12-24 | fin | mito | mito x fato + 3 passos + custos/riscos + CTA | credito sem historico nos EUA: nao e score ruim; como comecar (CFPB/myFICO) | ameixa | anton | Will-PT | groove
+2026-12-26 | fin | cinetico | alerta + 3 passos + fonte FTC + CTA | golpe do falso banco: banco nunca manda transferir; verificar por numero conhecido (FTC) | esmeralda | dmsans | Diego | bright
