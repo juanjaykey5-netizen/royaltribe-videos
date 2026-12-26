@@ -1,0 +1,99 @@
+{
+ "estilo": "cinetico",
+ "theme": "esmeralda",
+ "font": "dmsans",
+ "durs": [
+  4.52,
+  7.08,
+  8.36,
+  4.44,
+  10.19,
+  4.27
+ ],
+ "scenes": [
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k1_fin140.jpg",
+   "tint": 0.66,
+   "lines": [
+    "Banco ligou",
+    "mandando",
+    "TRANSFERIR?"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "Isso é golpe",
+   "logo": true
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k2_fin147.jpg",
+   "tint": 0.68,
+   "lines": [
+    "Banco NUNCA",
+    "manda você",
+    "transferir"
+   ],
+   "hl": [
+    0
+   ],
+   "sub": "nem pede senha ou código (FTC)"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k3_fin144.jpg",
+   "tint": 0.7,
+   "lines": [
+    "Conta nova",
+    "no seu nome?",
+    "É do golpista"
+   ],
+   "hl": [
+    2
+   ],
+   "sub": "ele guia cada passo"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k4_fin141.jpg",
+   "tint": 0.68,
+   "lines": [
+    "DESLIGUE",
+    "e ligue no",
+    "número oficial"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k5_fin158.jpg",
+   "tint": 0.7,
+   "lines": [
+    "App paga como",
+    "DINHEIRO VIVO",
+    "difícil de voltar"
+   ],
+   "hl": [
+    1
+   ],
+   "sub": "Denuncie: ReportFraud.ftc.gov"
+  },
+  {
+   "type": "kin",
+   "img": "imagens/2026-12-26_golpe_banco_k6_fin151.jpg",
+   "tint": 0.66,
+   "lines": [
+    "SALVE e mande",
+    "a quem usa app",
+    "de pagamento"
+   ],
+   "hl": [
+    0
+   ],
+   "ref": "Fonte: FTC"
+  }
+ ]
+}
