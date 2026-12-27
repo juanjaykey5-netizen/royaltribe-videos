@@ -1,0 +1,15 @@
+{
+ "theme": "esmeralda",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"SEGURO DE VIDA","l1":"Por que o mesmo seguro custa mais aos 40 do que aos 25?","hl":"Idade e saúde entram no preço","sub":"Arraste e entenda"},
+  {"type":"alert","tag":"FATO","title":"O preço depende de você","body":["Guia da Flórida: idade, saúde, hábitos (como fumar) e histórico familiar pesam.","Um preço bom aos 25 pode não ser bom aos 40."]},
+  {"type":"tip","n":1,"title":"Underwriting: a análise de risco","body":["A seguradora usa suas informações para decidir se aprova e quanto cobra.","Dependendo dos critérios, pode pedir exame médico."]},
+  {"type":"tip","n":2,"title":"Temporário: tem prazo","body":["Paga se a morte ocorrer dentro do prazo, como 10 ou 20 anos.","Costuma custar menos quando você é mais jovem.","Ao fim do prazo, a cobertura acaba."]},
+  {"type":"alert","tag":"ATENÇÃO","title":"Resposta errada pode custar caro","body":["Erro na proposta pode levar à negação de um pedido de indenização.","Responda com exatidão. Não esconda informação."]},
+  {"type":"tip","n":3,"title":"Compare antes de decidir","body":["Compare apólices de mais de uma empresa.","Entenda garantias, custos e penalidades de resgate."]},
+  {"type":"tip","n":4,"title":"Revise seus beneficiários","body":["Confira a cada poucos anos se continuam os mesmos.","Veja quem é o principal e quem é o contingente."]},
+  {"type":"list","title":"Antes de pedir cotação","items":["Idade e saúde mudam o preço","Compare mais de uma empresa","Responda a proposta com exatidão","Leia garantias, custos e prazo","Revise os beneficiários"]},
+  {"type":"cta","l1":"Quer entender as opções?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: NAIC (Consumer Insight, 2023) e Florida Department of Financial Services (guia de seguro de vida). Seguro de vida é proteção, não investimento; custos, prazos e aprovação variam. Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
