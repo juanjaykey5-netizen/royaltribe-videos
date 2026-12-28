@@ -101,3 +101,8 @@
 2026-12-26 | fin_141.jpg | golpe do falso banco (cinetico)
 2026-12-26 | fin_158.jpg | golpe do falso banco (cinetico)
 2026-12-26 | fin_151.jpg | golpe do falso banco (cinetico)
+2026-12-28 | fin_117.jpg | cobrador de dívidas (quiz)
+2026-12-28 | fin_145.jpg | cobrador de dívidas (quiz)
+2026-12-28 | fin_139.jpg | cobrador de dívidas (quiz)
+2026-12-28 | fin_128.jpg | cobrador de dívidas (quiz)
+2026-12-28 | fin_129.jpg | cobrador de dívidas (quiz)

@@ -1,0 +1,8 @@
+{"estilo":"quiz","theme":"grafite","font":"oswald","durs":[6.11,8.28,10.53,8.36,7.79],
+"scenes":[
+{"type":"quizq","label":"QUIZ DE FINANÇAS","img":"imagens/2026-12-28_cobrador_quiz_fin117.jpg","tint":0.7,"q":"Prazo para contestar a cobrança?","opts":["10 dias","30 dias","60 dias"]},
+{"type":"quizans","img":"imagens/2026-12-28_cobrador_resposta_fin145.jpg","tint":0.8,"q":"Prazo para contestar a cobrança?","opts":["10 dias","30 dias","60 dias"],"correct":1,"text":"30 dias após o aviso, por escrito","ref":"Fonte: CFPB e FTC"},
+{"type":"kin","img":"imagens/2026-12-28_cobrador_carta_fin139.jpg","tint":0.72,"lines":["CONTESTAR","NÃO APAGA","a dívida"],"hl":[1],"size":128,"sub":"envie com recibo e guarde cópia (FTC)"},
+{"type":"kin","img":"imagens/2026-12-28_cobrador_horario_fin128.jpg","tint":0.7,"lines":["LIGAÇÕES:","8h às 21h","em regra"],"hl":[1],"size":128,"sub":"abuso? faça queixa no CFPB"},
+{"type":"kin","img":"imagens/2026-12-28_cobrador_cta_fin129.jpg","tint":0.7,"lines":["SALVE E MANDE","para quem está","organizando","as finanças nos EUA"],"hl":[0],"size":104,"logo":true,"disc":["Conteúdo educacional, não é aconselhamento financeiro."]}
+]}
