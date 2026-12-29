@@ -1,0 +1,15 @@
+{
+ "theme": "ameixa",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {"type":"cover","kicker":"IMPOSTO NOS EUA","l1":"Antes de declarar, espere estes papéis","hl":"Número errado atrasa tudo","sub":"Arraste e veja o passo a passo"},
+  {"type":"alert","tag":"DADO OFICIAL","title":"Empregador tem até 31 de janeiro","body":["Segundo o IRS (Taxpayer Advocate), empregadores e escolas têm até 31 de janeiro para enviar W-2 e 1098-T.","Outros formulários 1099 podem ter datas diferentes."]},
+  {"type":"alert","tag":"ATENÇÃO","title":"Declarar cedo demais pode custar tempo","body":["O W-2 final pode ter ajustes, bônus e gorjetas que não estavam no holerite.","Se os números não baterem com o que o empregador informou, a declaração pode atrasar."]},
+  {"type":"tip","n":1,"title":"Compare o W-2 com seu último holerite","body":["Confira os valores do ano com o holerite final.","Anote qualquer diferença antes de declarar."]},
+  {"type":"tip","n":2,"title":"Faltou ou veio errado? Veja sua conta no IRS","body":["O IRS orienta checar sua conta online para indivíduos.","Se não estiver lá, fale com o empregador ou o pagador."]},
+  {"type":"tip","n":3,"title":"Nada até o fim de fevereiro? Ligue","body":["IRS: 800-829-1040. Tenha em mãos seus dados e os do empregador.","O IRS entra em contato com o empregador por você."]},
+  {"type":"tip","n":4,"title":"Plano B: o Formulário 4852","body":["Sem o formulário a tempo, dá para declarar com o Form 4852, estimando salário e imposto retido.","Se o documento chegar diferente depois, é preciso emendar (Form 1040-X)."]},
+  {"type":"list","title":"Seu checklist de janeiro","items":["Separar o W-2 e os outros formulários","Comparar com o último holerite","Faltou? Ver a conta online no IRS","Falar com empregador ou pagador","Fim de fevereiro: ligar para o IRS"]},
+  {"type":"cta","l1":"Quer organizar seus papéis de imposto?","hl":"Fale conosco","sub":"Consultoria para famílias brasileiras e hispânicas na Flórida.","kw":"CONSULTORIA","disc":"Fontes: IRS (Topic 154) e Taxpayer Advocate Service (IRS). Conteúdo educacional, não é aconselhamento financeiro, jurídico ou de investimento."}
+ ]
+}
