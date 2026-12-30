@@ -1,0 +1,33 @@
+{
+ "theme": "por-do-sol",
+ "font": "nunito",
+ "estilo": "padrao",
+ "durs": [5.41, 8.91, 8.91, 11.73, 7.0, 5.89],
+ "scenes": [
+  {"type": "hook", "img": "imagens/2026-12-30_financiar_hook_fin162.jpg", "tint": 0.68, "blur": 6,
+   "l1": "Cotou financiamento", "l2": "em 5 bancos?", "big": "= 1?", "ring": "5 = 1", "ringlabel": "consulta",
+   "sub1": "Na janela certa, pode contar", "sub2": "como uma só no seu score"},
+  {"type": "stat", "img": "imagens/2026-12-30_financiar_stat_fin167.jpg", "tint": 0.68, "blur": 6,
+   "title": "Janela para comparar", "big": "14 a 45", "unit": "dias",
+   "line": "pedidos do mesmo tipo de empréstimo", "chips": ["FICO antigo", "14 dias", "FICO novo", "45 dias"],
+   "foot": "Fontes: CFPB e myFICO", "bright": true},
+  {"type": "calc", "img": "imagens/2026-12-30_financiar_calc_fin168.jpg", "tint": 0.7, "blur": 6,
+   "title": "Peso no score",
+   "rows": [["Cada consulta", "< 5 pontos"], ["Cinco separadas", "< 25 pontos"]],
+   "result": ["Na mesma janela", "1 só"],
+   "foot": "Para a maioria. Varia por pessoa.", "labsize": 46, "footsize": 40},
+  {"type": "cards", "img": "imagens/2026-12-30_financiar_cards_fin165.jpg", "tint": 0.7, "blur": 6,
+   "t1": "3 passos para", "t2": "comparar",
+   "cards": [["1", "Compare em 14 dias", "Fechar tudo na mesma", "janela é o mais seguro."],
+             ["2", "Peça pré-aprovação", "Antes de ir ao", "vendedor ou à loja."],
+             ["3", "Veja o custo total", "Taxa e juros do prazo,", "não só a parcela."]],
+   "note": "Fontes: CFPB e myFICO", "tisize": 60, "lsize": 46, "notesize": 42},
+  {"type": "rule", "img": "imagens/2026-12-30_financiar_rule_fin166.jpg", "tint": 0.7, "blur": 6,
+   "a": "Carro e casa", "b": "contam", "c": "separado.",
+   "w1": "Parcela menor pode custar", "w2": "mais juros no total.",
+   "label": "ATENÇÃO", "w1size": 52, "w2size": 52},
+  {"type": "cta", "img": "imagens/2026-12-30_financiar_cta_fin170.jpg", "tint": 0.7, "blur": 6,
+   "a": "Salve e mande", "b": "para quem vai financiar", "c": "nos EUA",
+   "disc": ["Conteúdo educacional. Não é aconselhamento financeiro.", "Regras podem variar por credor. Confirme com o seu.", "Fontes: CFPB, myFICO"], "discsize": 36}
+ ]
+}
