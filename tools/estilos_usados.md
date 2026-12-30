@@ -56,3 +56,4 @@
 2026-12-26 | fin | cinetico | alerta + 3 passos + fonte FTC + CTA | golpe do falso banco: banco nunca manda transferir; verificar por numero conhecido (FTC) | esmeralda | dmsans | Diego | bright
 2026-12-28 | fin | quiz | quiz + 2 fatos + alerta + CTA | cobrador de dívidas: 30 dias para contestar por escrito; horário das ligações (CFPB/FTC) | grafite | oswald | Roberta | drive
 2026-12-30 | fin | padrao | alerta + 3 passos + custos/riscos + CTA | cotar financiamento em 14 a 45 dias conta como 1 consulta no score (CFPB/myFICO) | por-do-sol | nunito | Keren | pulse
+2026-12-30 | car | carrossel-padrao | mito x texto + versiculo | 1 Timoteo 6:10: amor do dinheiro, nao o dinheiro (ARC nao conferido online) | menta | fira | - | -
