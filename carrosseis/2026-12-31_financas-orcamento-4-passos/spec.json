@@ -1,0 +1,77 @@
+{
+ "theme": "grafite",
+ "handle": "@realstart.consultantofc",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ORÇAMENTO PARA 2027",
+   "l1": "Fim de mês sempre apertado? Pode ser",
+   "hl": "o calendário das contas",
+   "sub": "4 passos para começar o ano com um plano"
+  },
+  {
+   "type": "tip",
+   "title": "Anote toda a sua renda",
+   "body": [
+    "Salário, bicos, pensão e benefícios entram na conta.",
+    "Quem tem mais de um trabalho ou renda variável precisa somar tudo."
+   ],
+   "n": 1
+  },
+  {
+   "type": "tip",
+   "title": "Registre os gastos, começando pequeno",
+   "body": [
+    "O CFPB sugere olhar uma semana por vez, com extrato ou recibos.",
+    "Anotar no dia a dia ajuda a pegar os gastos pequenos."
+   ],
+   "n": 2
+  },
+  {
+   "type": "alert",
+   "tag": "PASSO 3",
+   "title": "Compare datas: quando entra x quando sai",
+   "body": [
+    "Às vezes o dinheiro falta porque as datas das contas e da renda não batem.",
+    "Um calendário de vencimentos mostra onde está o aperto."
+   ],
+   "n": 3
+  },
+  {
+   "type": "tip",
+   "title": "Monte um orçamento realista",
+   "body": [
+    "Junte renda, gastos e contas numa planilha simples.",
+    "Compare o gasto real com o orçamento todo mês, ou com mais frequência."
+   ],
+   "n": 4
+  },
+  {
+   "type": "tip",
+   "title": "Defina uma meta e ajuste quando mudar",
+   "body": [
+    "Meta pequena ou grande: ter um objetivo ajuda a manter o hábito.",
+    "Mudou de emprego ou de hábitos? Atualize o orçamento."
+   ],
+   "n": 5
+  },
+  {
+   "type": "list",
+   "title": "Checklist para o dia 1º de janeiro",
+   "items": [
+    "Liste toda a renda do mês",
+    "Separe as faturas e as datas",
+    "Anote os gastos por 1 semana",
+    "Escolha 1 meta para 2027"
+   ]
+  },
+  {
+   "type": "cta",
+   "l1": "Quer ajuda para montar o seu plano?",
+   "hl": "Fale com a gente",
+   "sub": "Consultoria para famílias brasileiras e hispânicas na Flórida.",
+   "kw": "CONSULTORIA",
+   "disc": "Fonte: CFPB (consumerfinance.gov). Conteúdo educacional. Não é aconselhamento financeiro, jurídico ou de investimento."
+  }
+ ]
+}
