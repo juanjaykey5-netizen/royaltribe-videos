@@ -112,3 +112,6 @@
 2026-12-30 | fin_165.jpg | cotar financiamento (padrao)
 2026-12-30 | fin_166.jpg | cotar financiamento (padrao)
 2026-12-30 | fin_170.jpg | cotar financiamento (padrao)
+2026-12-31 | V09-1.jpg | Salmos 23:1 (mito)
+2026-12-31 | V09-2.jpg | Salmos 23:1 (mito)
+2026-12-31 | V09-3.jpg | Salmos 23:1 (mito)

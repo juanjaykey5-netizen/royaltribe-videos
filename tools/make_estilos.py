@@ -131,8 +131,8 @@ def mito(sp, d):
         tl = wrap(sp['text'], 'Poppins-Bold', 76, 840)
         a = eo3(pr(t, t3 + 0.3, 0.5)); lines_block(img, tl, W / 2, 1110, 72, M.WHITE if foto else M.BG0, a, step=88)
         if foto and t > t3: RR(img, (240, 912, 840, 920), 4, M.GOLD + (255,), a=eo3(pr(t, t3, 0.4)))
-        circle(img, W / 2, 1345 + (40 if foto and len(tl) > 2 else 0), 46, M.TEAL, a=eo3(pr(t, t3 + 1.2, 0.4)))
-        M.check(img, W / 2, 1347 + (40 if foto and len(tl) > 2 else 0), 44, pr(t, t3 + 1.4, 0.6), color=M.BG0, w=10)
+        circle(img, W / 2, 1345 + (30 if len(tl) > 2 else 0), 46, M.TEAL, a=eo3(pr(t, t3 + 1.2, 0.4)))
+        M.check(img, W / 2, 1347 + (30 if len(tl) > 2 else 0), 44, pr(t, t3 + 1.4, 0.6), color=M.BG0, w=10)
         RR(img, (270, 1425, 810, 1515), 45, (M.GOLD if foto else M.BG0) + (255,), a=eo3(pr(t, t3 + 1.8, 0.5)))
         T(img, sp['ref'], W / 2, 1470, 42, M.BG0 if foto else M.GOLD, a=eo3(pr(t, t3 + 1.8, 0.5)), shadow=False)
         if sp.get('foot'):

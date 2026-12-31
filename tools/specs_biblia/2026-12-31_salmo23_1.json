@@ -1,0 +1,98 @@
+{
+ "estilo": "mito",
+ "theme": "royal",
+ "font": "montserrat",
+ "durs": [
+  5.33,
+  6.43,
+  7.71,
+  7.81,
+  6.11,
+  8.84
+ ],
+ "brand": {
+  "logo": "brand/aljava_transparente.png",
+  "name": ""
+ },
+ "scenes": [
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "lines": [
+    "Cansado de",
+    "carregar tudo",
+    "sozinho?"
+   ],
+   "hl": [
+    1
+   ],
+   "img": "imagens/biblia/V09-1.jpg",
+   "sub": "Um versículo para hoje"
+  },
+  {
+   "type": "mito",
+   "myth": "Eu preciso dar conta de tudo sozinho",
+   "text": "O Senhor é o meu pastor; nada me faltará",
+   "ref": "Salmos 23:1",
+   "foot": "Almeida Revista e Corrigida (ARC)"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "lines": [
+    "Não é o",
+    "pastor.",
+    "É o MEU",
+    "pastor"
+   ],
+   "hl": [
+    2
+   ],
+   "img": "imagens/biblia/V09-1.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "lines": [
+    "Descanso",
+    "e águas",
+    "tranquilas"
+   ],
+   "hl": [
+    0
+   ],
+   "img": "imagens/biblia/V09-2.jpg",
+   "sub": "Salmos 23:2"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "lines": [
+    "Cuidado",
+    "que",
+    "acompanha"
+   ],
+   "hl": [
+    0
+   ],
+   "img": "imagens/biblia/V09-3.jpg"
+  },
+  {
+   "type": "kin",
+   "tint": 0.5,
+   "lines": [
+    "Estude a Bíblia",
+    "com o",
+    "Aljava GC"
+   ],
+   "hl": [
+    2
+   ],
+   "img": "imagens/biblia/V09-2.jpg",
+   "logo": true,
+   "disc": [
+    "Reflexão cristã, não substitui sua igreja local."
+   ]
+  }
+ ]
+}
