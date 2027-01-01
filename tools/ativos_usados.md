@@ -115,3 +115,8 @@
 2026-12-31 | V09-1.jpg | Salmos 23:1 (mito)
 2026-12-31 | V09-2.jpg | Salmos 23:1 (mito)
 2026-12-31 | V09-3.jpg | Salmos 23:1 (mito)
+2027-01-01 | V08-1.jpg | Daniel 6 cova dos leoes (cinetico)
+2027-01-01 | V08-2.jpg | Daniel 6 cova dos leoes (cinetico)
+2027-01-01 | V08-3.jpg | Daniel 6 cova dos leoes (cinetico)
+2027-01-01 | V08-4.jpg | Daniel 6 cova dos leoes (cinetico)
+2027-01-01 | V08-6.jpg | Daniel 6 cova dos leoes (cinetico)
