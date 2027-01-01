@@ -1,0 +1,11 @@
+{"estilo":"cinetico","theme":"oceano","font":"merriweather",
+"durs":[5.80,7.89,5.80,8.91,7.89,8.11],
+"brand":{"logo":"brand/aljava_transparente.png","name":""},
+"scenes":[
+{"type":"kin","tint":0.45,"size":92,"lines":["Proibido","de orar,","Daniel orou"],"hl":[2],"sub":"Daniel 6 (ARC)","img":"imagens/biblia/V08-1.jpg","logo":true},
+{"type":"kin","tint":0.45,"size":92,"lines":["Soube do","decreto e","orou a Deus"],"hl":[2],"sub":"Daniel 6:10","img":"imagens/biblia/V08-2.jpg"},
+{"type":"kin","tint":0.4,"size":92,"lines":["Lançado na","cova dos","leões"],"hl":[2],"sub":"Daniel 6:16 (ARC)","img":"imagens/biblia/V08-3.jpg"},
+{"type":"kin","tint":0.4,"size":88,"lines":["Deus fechou","a boca","dos leões"],"hl":[1],"sub":"Daniel 6:22 (ARC)","img":"imagens/biblia/V08-4.jpg"},
+{"type":"kin","tint":0.5,"size":92,"lines":["Fiel a Deus","mesmo sob","pressão"],"hl":[0],"sub":"qual hábito de fé você mantém?","img":"imagens/biblia/V08-6.jpg"},
+{"type":"kin","size":92,"lines":["Estude a Bíblia","com o","Aljava GC"],"hl":[2],"logo":true,"disc":["Reflexão cristã, não substitui sua igreja local"]}
+]}
