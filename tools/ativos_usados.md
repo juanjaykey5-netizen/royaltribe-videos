@@ -120,3 +120,8 @@
 2027-01-01 | V08-3.jpg | Daniel 6 cova dos leoes (cinetico)
 2027-01-01 | V08-4.jpg | Daniel 6 cova dos leoes (cinetico)
 2027-01-01 | V08-6.jpg | Daniel 6 cova dos leoes (cinetico)
+2027-01-02 | fin_124.jpg | uso do limite do cartao (quiz)
+2027-01-02 | fin_121.jpg | uso do limite do cartao (quiz)
+2027-01-02 | fin_150.jpg | uso do limite do cartao (quiz)
+2027-01-02 | fin_137.jpg | uso do limite do cartao (quiz)
+2027-01-02 | fin_148.jpg | uso do limite do cartao (quiz)

@@ -59,3 +59,4 @@
 2026-12-30 | car | carrossel-padrao | mito x texto + versiculo | 1 Timoteo 6:10: amor do dinheiro, nao o dinheiro (ARC nao conferido online) | menta | fira | - | -
 2026-12-31 | bib | mito | versiculo + reflexao | Salmos 23:1-2 o Senhor e o meu pastor | royal | montserrat | Will-PT | warm
 2027-01-01 | bib | cinetico | historia em 6 cenas | Daniel 6:10,16,22 (Daniel e a cova dos leoes) | oceano | merriweather | Diego | calm
+2027-01-02 | fin | quiz | quiz + 2 fatos + alerta + CTA | utilizacao do limite do cartao: menor e melhor; pagar antes do fechamento (myFICO) | lavanda | archivo | Roberta | dream

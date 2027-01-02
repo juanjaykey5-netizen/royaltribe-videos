@@ -1,0 +1,89 @@
+{
+"estilo": "quiz",
+"theme": "lavanda",
+"font": "archivo",
+"durs": [
+8.75,
+9.09,
+9.56,
+10.45,
+7.87
+],
+"scenes": [
+{
+"type": "quizq",
+"label": "QUIZ DE FINANÇAS",
+"img": "imagens/2027-01-02_limite_quiz_fin124.jpg",
+"tint": 0.68,
+"q": "Quanto do limite usar?",
+"opts": [
+"10%",
+"30%",
+"90%"
+]
+},
+{
+"type": "quizans",
+"img": "imagens/2027-01-02_limite_resposta_fin121.jpg",
+"tint": 0.78,
+"q": "Quanto do limite usar?",
+"opts": [
+"10%",
+"30%",
+"90%"
+],
+"correct": 0,
+"text": "Menor é melhor: a myFICO cita abaixo de 10%",
+"ref": "Fonte: myFICO"
+},
+{
+"type": "kin",
+"img": "imagens/2027-01-02_limite_fatura_fin150.jpg",
+"tint": 0.72,
+"lines": [
+"UTILIZAÇÃO",
+"= quanto do",
+"limite você usa"
+],
+"hl": [
+0
+],
+"size": 120,
+"sub": "vale no total e em cada cartão (myFICO)"
+},
+{
+"type": "kin",
+"img": "imagens/2027-01-02_limite_fechamento_fin137.jpg",
+"tint": 0.7,
+"lines": [
+"PAGUE ANTES",
+"do fechamento",
+"da fatura"
+],
+"hl": [
+0
+],
+"size": 120,
+"sub": "sem garantia de efeito; juros se não pagar tudo"
+},
+{
+"type": "kin",
+"img": "imagens/2027-01-02_limite_cta_fin148.jpg",
+"tint": 0.7,
+"lines": [
+"SALVE E MANDE",
+"para quem organiza",
+"as finanças",
+"nos EUA"
+],
+"hl": [
+0
+],
+"size": 96,
+"logo": true,
+"disc": [
+"Conteúdo educacional, não é aconselhamento financeiro."
+]
+}
+]
+}
